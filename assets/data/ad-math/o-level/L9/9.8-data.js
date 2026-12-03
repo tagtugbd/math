@@ -7,8 +7,8 @@
 
 const exercise98Solutions = {
   title: "9.8: Reciprocal and Quadratic Trigonometric Equations",
-  subtitle: "Solving equations involving sec, csc, cot and quadratic forms",
-  description: "Master solving equations with reciprocal trigonometric functions and those that reduce to quadratic equations. This lesson covers converting to primary ratios, handling compound angles, and using Pythagorean identities (sec²x = 1 + tan²x, csc²x = 1 + cot²x) to factorise equations.",
+  subtitle: "Solving equations involving sec, cosec, cot and quadratic forms",
+  description: "Master solving equations with reciprocal trigonometric functions and those that reduce to quadratic equations. This lesson covers converting to primary ratios, handling compound angles, and using Pythagorean identities (sec²x = 1 + tan²x, cosec²x = 1 + cot²x) to factorise equations.",
 
   sections: [
     {
@@ -39,7 +39,7 @@ const exercise98Solutions = {
         },
         {
           id: "1c",
-          question: "csc x = -2",
+          question: "cosec x = -2",
           steps: [
             "\\sin x = -\\frac{1}{2}",
             "\\text{Reference angle is } 30^\\circ. \\text{ Sine is negative in Q3 and Q4.}",
@@ -67,7 +67,7 @@ const exercise98Solutions = {
       problems: [
         {
           id: "2a",
-          question: "csc x = 5",
+          question: "cosec x = 5",
           steps: [
             "\\sin x = \\frac{1}{5} = 0.2",
             "x = \\sin^{-1}(0.2) \\approx 0.201 \\text{ rad}",
@@ -129,7 +129,7 @@ const exercise98Solutions = {
         },
         {
           id: "3b",
-          question: "csc 2x = 5",
+          question: "cosec 2x = 5",
           steps: [
             "\\sin 2x = 0.2",
             "\\text{Domain for } 2x \\text{ is } 0^\\circ \\le 2x \\le 360^\\circ.",
@@ -152,9 +152,9 @@ const exercise98Solutions = {
         },
         {
           id: "3d",
-          question: "5csc 2x = -7",
+          question: "5cosec 2x = -7",
           steps: [
-            "\\csc 2x = -\\frac{7}{5} \\implies \\sin 2x = -\\frac{5}{7}",
+            "\\cosec 2x = -\\frac{7}{5} \\implies \\sin 2x = -\\frac{5}{7}",
             "\\text{Principal value: } \\sin^{-1}(-5/7) \\approx -45.58^\\circ",
             "\\text{Domain for } 2x \\text{ is } 0^\\circ \\le 2x \\le 360^\\circ. \\text{ Sine is negative in Q3 and Q4.}",
             "2x_1 = 180^\\circ - (-45.58^\\circ) = 225.58^\\circ \\implies x_1 \\approx 112.79^\\circ",
@@ -180,7 +180,7 @@ const exercise98Solutions = {
         },
         {
           id: "4b",
-          question: "\\csc(2x + 45^\\circ) = -5 \\text{ for } 0^\\circ \\le x \\le 180^\\circ",
+          question: "\\cosec(2x + 45^\\circ) = -5 \\text{ for } 0^\\circ \\le x \\le 180^\\circ",
           steps: [
             "\\sin(2x + 45^\\circ) = -0.2",
             "\\text{Let } u = 2x + 45^\\circ. \\text{ For } 0^\\circ \\le x \\le 180^\\circ, \\text{ domain for } u \\text{ is } 45^\\circ \\le u \\le 405^\\circ.",
@@ -292,13 +292,13 @@ const exercise98Solutions = {
         },
         {
           id: "6d",
-          question: "2\\cot^2 x - 5\\csc x - 1 = 0",
+          question: "2\\cot^2 x - 5\\cosec x - 1 = 0",
           steps: [
-            "\\text{Use } \\cot^2 x = \\csc^2 x - 1:",
-            "2(\\csc^2 x - 1) - 5\\csc x - 1 = 0 \\implies 2\\csc^2 x - 5\\csc x - 3 = 0",
-            "\\text{Factorise:  (2csc x + 1)(csc x - 3) = 0}",
-            "\\text{Case 1: } \\csc x = -1/2 \\implies \\sin x = -2 \\text{ (Reject, no solution)}",
-            "\\text{Case 2: } \\csc x = 3 \\implies \\sin x = 1/3 \\implies x \\approx 19.47^\\circ, 160.53^\\circ"
+            "\\text{Use } \\cot^2 x = \\cosec^2 x - 1:",
+            "2(\\cosec^2 x - 1) - 5\\cosec x - 1 = 0 \\implies 2\\cosec^2 x - 5\\cosec x - 3 = 0",
+            "\\text{Factorise:  (2cosec x + 1)(cosec x - 3) = 0}",
+            "\\text{Case 1: } \\cosec x = -1/2 \\implies \\sin x = -2 \\text{ (Reject, no solution)}",
+            "\\text{Case 2: } \\cosec x = 3 \\implies \\sin x = 1/3 \\implies x \\approx 19.47^\\circ, 160.53^\\circ"
           ]
         },
         {
