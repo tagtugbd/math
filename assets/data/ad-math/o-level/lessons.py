@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 
 # Define the target output directory path
-OUTPUT_DIR = Path("../../../../o-level/additional-math/chapter-10-permutations-and-combinations")
+OUTPUT_DIR = Path("../../../../../o-level/additional-math/chapter-9-trigonometry")
 
 # Updated Master Production Blueprint Layout Template Integration
 HTML_TEMPLATE = """<!DOCTYPE html>
@@ -504,35 +504,39 @@ def parse_js_file(file_path):
 
 
 def needs_math(text):
+  """
+    Returns True if the string contains math expressions or LaTeX commands
+    that need MathJax rendering, and False for plain text / simple labels.
     """
-    Returns True ONLY if the string contains complex math constructs 
-    that require MathJax (e.g., fractions, roots, powers, subscripts).
-    Spacing commands like \quad, plain text, and factorials return False.
-    """
-    if not text:
-        return False
-    
-    # Clean out \text{...} wrappers
-    stripped = re.sub(r'\\text\{([^}]*)\}', r'\1', text)
-    
-    # Remove spacing/formatting commands so they don't trigger MathJax
-    for spacing_cmd in ['\\quad', '\\qquad', '\\,', '\\;', '\\!']:
-        stripped = stripped.replace(spacing_cmd, '')
-        
-    stripped = stripped.strip()
-    
-    # Trigger MathJax ONLY for heavy LaTeX layout commands or structural math symbols
-    complex_math_indicators = [
-        '\\frac', '\\sqrt', '\\sum', '\\int', '\\pmatrix', 
-        '\\binom', '\\times', '\\div', '\\leq', '\\geq', '\\neq',
-        '^', '_'
-    ]
-    
-    for indicator in complex_math_indicators:
-        if indicator in stripped:
-            return True
-            
+  if not text:
     return False
+
+  # Remove \text{...} blocks so plain English labels don't trigger MathJax
+  stripped = re.sub(r"\\text\{[^}]*\}", "", text)
+
+  # Remove spacing/formatting commands
+  for spacing_cmd in ["\\quad", "\\qquad", "\\,", "\\;", "\\!", "\\ "]:
+    stripped = stripped.replace(spacing_cmd, "")
+
+  stripped = stripped.strip()
+  if not stripped:
+    return False
+
+  complex_math_indicators = [
+          '\\frac', '\\sqrt', '\\sum', '\\int', '\\lim',
+          '\\log', '\\ln', '\\exp',
+          '\\sin', '\\cos', '\\tan', '\\csc', '\\sec', '\\cot',
+          '\\arcsin', '\\arccos', '\\arctan',
+          '\\sinh', '\\cosh', '\\tanh',
+          '\\pmatrix', '\\binom',
+          '\\times', '\\div', '\\pm', '\\mp', '\\cdot',
+          '\\le', '\\ge', '\\leq', '\\geq', '\\neq', '\\approx', '\\equiv',
+          '\\infty', '\\in', '\\notin', '\\cup', '\\cap', '\\subset', '\\mathbb',
+          '\\theta', '\\pi', '\\alpha', '\\beta', '\\gamma', '\\phi',
+          '^', '_'
+      ]
+
+  return any(indicator in stripped for indicator in complex_math_indicators)
 
 def clean_plain_text(text):
     """Strips outer/inner \text{...} and spacing commands for clean plain text display."""

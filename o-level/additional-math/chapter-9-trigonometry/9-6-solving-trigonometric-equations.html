@@ -28,7 +28,8 @@
       processEscapes: true
     },
     options: {
-      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
+      enableMenu: false
     }
     };
     </script>
@@ -64,6 +65,15 @@
     <!-- Dynamic Content Hero Banner Area Section Module Block -->
       <div class="wrap hero">
         <div>
+          <div class="crumbs">
+            <a href="/">Home</a> /
+            <a href="/o-level/additional-math/solution-manual.html"
+              >Additional Mathematics /</a
+            >
+            <a href="/o-level/additional-math/chapter-10-permutations-and-combinations.html"
+              >Chapter 10</a
+            >
+          </div>
           <h1>9.6: Solving Trigonometric Equations</h1>
           <h2><h2>Finding angles using inverse functions, factorisation, and quadratic methods</h2></h2>
           <p>
@@ -215,7 +225,7 @@
     <div class="m-steps">
       <div class="m-step">\[ 4\sin x = 3 \implies \sin x = 0.75 \]</div>
       <div class="m-step">\[ x = \sin^{-1}(0.75) \approx 48.59^\circ \]</div>
-      <div class="m-step">\[ \text{Positive sine means Q1 and Q2.} \]</div>
+      <div class="m-step">Positive sine means Q1 and Q2.</div>
       <div class="m-step">\[ x_1 \approx 48.59^\circ \]</div>
       <div class="m-step">\[ x_2 = 180^\circ - 48.59^\circ = 131.41^\circ \]</div>
     </div>
@@ -225,7 +235,7 @@
     <div class="m-steps">
       <div class="m-step">\[ 2\cos x = -1 \implies \cos x = -0.5 \]</div>
       <div class="m-step">\[ x = \cos^{-1}(-0.5) = 120^\circ \]</div>
-      <div class="m-step">\[ \text{Negative cosine means Q2 and Q3.} \]</div>
+      <div class="m-step">Negative cosine means Q2 and Q3.</div>
       <div class="m-step">\[ x_1 = 120^\circ \]</div>
       <div class="m-step">\[ x_2 = 360^\circ - 120^\circ = 240^\circ \]</div>
     </div>
@@ -237,7 +247,7 @@
     <p class="question">2a. \( \cos x = 0.5 \)</p>
     <div class="m-steps">
       <div class="m-step">\[ \text{Reference angle: } \cos^{-1}(0.5) = \frac{\pi}{3} \]</div>
-      <div class="m-step">\[ \text{Positive cosine means Q1 and Q4.} \]</div>
+      <div class="m-step">Positive cosine means Q1 and Q4.</div>
       <div class="m-step">\[ x_1 = \frac{\pi}{3} \]</div>
       <div class="m-step">\[ x_2 = 2\pi - \frac{\pi}{3} = \frac{5\pi}{3} \]</div>
     </div>
@@ -246,7 +256,7 @@
     <p class="question">2b. \( \tan x = 0.2 \)</p>
     <div class="m-steps">
       <div class="m-step">\[ x = \tan^{-1}(0.2) \approx 0.197 \text{ radians} \]</div>
-      <div class="m-step">\[ \text{Positive tangent means Q1 and Q3.} \]</div>
+      <div class="m-step">Positive tangent means Q1 and Q3.</div>
       <div class="m-step">\[ x_1 \approx 0.197 \]</div>
       <div class="m-step">\[ x_2 = \pi + 0.197 \approx 3.339 \]</div>
     </div>
@@ -255,15 +265,15 @@
     <p class="question">2c. \( \sin x = 2 \)</p>
     <div class="m-steps">
       <div class="m-step">\[ \text{The range of } \sin x \text{ is } [-1, 1]. \]</div>
-      <div class="m-step">\[ \text{Since } 2 > 1, \text{ there are no real solutions.} \]</div>
-      <div class="m-step">\[ \text{No solution.} \]</div>
+      <div class="m-step">Since  2 &gt; 1,  there are no real solutions.</div>
+      <div class="m-step">No solution.</div>
     </div>
   </div>
   <div class="problem" id="p-2-2d">
     <p class="question">2d. \( \tan x = -3 \)</p>
     <div class="m-steps">
       <div class="m-step">\[ \text{Principal value: } x = \tan^{-1}(-3) \approx -1.249 \]</div>
-      <div class="m-step">\[ \text{Negative tangent means Q2 and Q4.} \]</div>
+      <div class="m-step">Negative tangent means Q2 and Q4.</div>
       <div class="m-step">\[ x_1 = \pi - 1.249 \approx 1.893 \]</div>
       <div class="m-step">\[ x_2 = 2\pi - 1.249 \approx 5.034 \]</div>
     </div>
@@ -272,7 +282,7 @@
     <p class="question">2e. \( \sin x = -0.75 \)</p>
     <div class="m-steps">
       <div class="m-step">\[ \text{Principal value: } x = \sin^{-1}(-0.75) \approx -0.848 \]</div>
-      <div class="m-step">\[ \text{Negative sine means Q3 and Q4.} \]</div>
+      <div class="m-step">Negative sine means Q3 and Q4.</div>
       <div class="m-step">\[ x_1 = \pi + 0.848 \approx 3.990 \]</div>
       <div class="m-step">\[ x_2 = 2\pi - 0.848 \approx 5.435 \]</div>
     </div>
@@ -281,7 +291,7 @@
     <p class="question">2f. \( \cos x = -0.55 \)</p>
     <div class="m-steps">
       <div class="m-step">\[ x = \cos^{-1}(-0.55) \approx 2.153 \]</div>
-      <div class="m-step">\[ \text{Negative cosine means Q2 and Q3.} \]</div>
+      <div class="m-step">Negative cosine means Q2 and Q3.</div>
       <div class="m-step">\[ x_1 \approx 2.153 \]</div>
       <div class="m-step">\[ x_2 = 2\pi - 2.153 \approx 4.130 \]</div>
     </div>
@@ -291,7 +301,7 @@
     <div class="m-steps">
       <div class="m-step">\[ \sin x = 0.25 \]</div>
       <div class="m-step">\[ x = \sin^{-1}(0.25) \approx 0.253 \]</div>
-      <div class="m-step">\[ \text{Positive sine means Q1 and Q2.} \]</div>
+      <div class="m-step">Positive sine means Q1 and Q2.</div>
       <div class="m-step">\[ x_1 \approx 0.253 \]</div>
       <div class="m-step">\[ x_2 = \pi - 0.253 \approx 2.889 \]</div>
     </div>
@@ -301,7 +311,7 @@
     <div class="m-steps">
       <div class="m-step">\[ \sin x = -0.4 \]</div>
       <div class="m-step">\[ \text{Principal value: } x = \sin^{-1}(-0.4) \approx -0.412 \]</div>
-      <div class="m-step">\[ \text{Negative sine means Q3 and Q4.} \]</div>
+      <div class="m-step">Negative sine means Q3 and Q4.</div>
       <div class="m-step">\[ x_1 = \pi + 0.412 \approx 3.553 \]</div>
       <div class="m-step">\[ x_2 = 2\pi - 0.412 \approx 5.871 \]</div>
     </div>
@@ -314,7 +324,7 @@
     <div class="m-steps">
       <div class="m-step">\[ \text{Domain for } 2x \text{ is } 0^\circ < 2x \le 360^\circ. \]</div>
       <div class="m-step">\[ 2x = \sin^{-1}(0.8) \approx 53.13^\circ \]</div>
-      <div class="m-step">\[ \text{Positive sine means Q1 and Q2.} \]</div>
+      <div class="m-step">Positive sine means Q1 and Q2.</div>
       <div class="m-step">\[ 2x_1 \approx 53.13^\circ \implies x_1 \approx 26.57^\circ \]</div>
       <div class="m-step">\[ 2x_2 = 180^\circ - 53.13^\circ = 126.87^\circ \implies x_2 \approx 63.43^\circ \]</div>
     </div>
@@ -324,7 +334,7 @@
     <div class="m-steps">
       <div class="m-step">\[ \text{Domain for } 2x \text{ is } 0^\circ < 2x \le 360^\circ. \]</div>
       <div class="m-step">\[ 2x = \cos^{-1}(-0.6) \approx 126.87^\circ \]</div>
-      <div class="m-step">\[ \text{Negative cosine means Q2 and Q3.} \]</div>
+      <div class="m-step">Negative cosine means Q2 and Q3.</div>
       <div class="m-step">\[ 2x_1 = 126.87^\circ \implies x_1 \approx 63.43^\circ \]</div>
       <div class="m-step">\[ 2x_2 = 360^\circ - 126.87^\circ = 233.13^\circ \implies x_2 \approx 116.57^\circ \]</div>
     </div>
@@ -334,7 +344,7 @@
     <div class="m-steps">
       <div class="m-step">\[ \text{Domain for } 2x \text{ is } 0^\circ < 2x \le 360^\circ. \]</div>
       <div class="m-step">\[ 2x = \tan^{-1}(2) \approx 63.43^\circ \]</div>
-      <div class="m-step">\[ \text{Positive tangent means Q1 and Q3.} \]</div>
+      <div class="m-step">Positive tangent means Q1 and Q3.</div>
       <div class="m-step">\[ 2x_1 = 63.43^\circ \implies x_1 \approx 31.72^\circ \]</div>
       <div class="m-step">\[ 2x_2 = 180^\circ + 63.43^\circ = 243.43^\circ \implies x_2 \approx 121.72^\circ \]</div>
     </div>
@@ -344,7 +354,7 @@
     <div class="m-steps">
       <div class="m-step">\[ \text{Domain for } 2x \text{ is } 0^\circ < 2x \le 360^\circ. \]</div>
       <div class="m-step">\[ \text{Principal value: } \sin^{-1}(-0.6) \approx -36.87^\circ \]</div>
-      <div class="m-step">\[ \text{Negative sine means Q3 and Q4.} \]</div>
+      <div class="m-step">Negative sine means Q3 and Q4.</div>
       <div class="m-step">\[ 2x_1 = 180^\circ + 36.87^\circ = 216.87^\circ \implies x_1 \approx 108.44^\circ \]</div>
       <div class="m-step">\[ 2x_2 = 360^\circ - 36.87^\circ = 323.13^\circ \implies x_2 \approx 161.57^\circ \]</div>
     </div>
@@ -354,7 +364,7 @@
     <div class="m-steps">
       <div class="m-step">\[ \cos 2x = 0.8 \]</div>
       <div class="m-step">\[ 2x = \cos^{-1}(0.8) \approx 36.87^\circ \]</div>
-      <div class="m-step">\[ \text{Positive cosine means Q1 and Q4.} \]</div>
+      <div class="m-step">Positive cosine means Q1 and Q4.</div>
       <div class="m-step">\[ 2x_1 = 36.87^\circ \implies x_1 \approx 18.44^\circ \]</div>
       <div class="m-step">\[ 2x_2 = 360^\circ - 36.87^\circ = 323.13^\circ \implies x_2 \approx 161.57^\circ \]</div>
     </div>
@@ -364,7 +374,7 @@
     <div class="m-steps">
       <div class="m-step">\[ \sin 2x = -\frac{2}{7} \approx -0.2857 \]</div>
       <div class="m-step">\[ \text{Principal value: } \sin^{-1}(-0.2857) \approx -16.6^\circ \]</div>
-      <div class="m-step">\[ \text{Negative sine means Q3 and Q4.} \]</div>
+      <div class="m-step">Negative sine means Q3 and Q4.</div>
       <div class="m-step">\[ 2x_1 = 180^\circ + 16.6^\circ = 196.6^\circ \implies x_1 \approx 98.3^\circ \]</div>
       <div class="m-step">\[ 2x_2 = 360^\circ - 16.6^\circ = 343.4^\circ \implies x_2 \approx 171.7^\circ \]</div>
     </div>
@@ -374,7 +384,7 @@
     <div class="m-steps">
       <div class="m-step">\[ 3\tan 2x = -1 \implies \tan 2x = -\frac{1}{3} \]</div>
       <div class="m-step">\[ \text{Principal value: } 2x = \tan^{-1}(-1/3) \approx -18.43^\circ \]</div>
-      <div class="m-step">\[ \text{Negative tangent means Q2 and Q4.} \]</div>
+      <div class="m-step">Negative tangent means Q2 and Q4.</div>
       <div class="m-step">\[ 2x_1 = 180^\circ - 18.43^\circ = 161.57^\circ \implies x_1 \approx 80.79^\circ \]</div>
       <div class="m-step">\[ 2x_2 = 360^\circ - 18.43^\circ = 341.57^\circ \implies x_2 \approx 170.79^\circ \]</div>
     </div>
@@ -384,7 +394,7 @@
     <div class="m-steps">
       <div class="m-step">\[ 3\sin 2x = 2 \implies \sin 2x = \frac{2}{3} \]</div>
       <div class="m-step">\[ 2x = \sin^{-1}(2/3) \approx 41.81^\circ \]</div>
-      <div class="m-step">\[ \text{Positive sine means Q1 and Q2.} \]</div>
+      <div class="m-step">Positive sine means Q1 and Q2.</div>
       <div class="m-step">\[ 2x_1 = 41.81^\circ \implies x_1 \approx 20.91^\circ \]</div>
       <div class="m-step">\[ 2x_2 = 180^\circ - 41.81^\circ = 138.19^\circ \implies x_2 \approx 69.10^\circ \]</div>
     </div>
@@ -407,7 +417,7 @@
       <div class="m-step">\[ \sin(2x + 45^\circ) = -\frac{5}{6} \approx -0.8333 \]</div>
       <div class="m-step">\[ \text{Let } u = 2x + 45^\circ. \text{ For } 0^\circ \le x \le 180^\circ, \text{ domain for } u \text{ is } 45^\circ \le u \le 405^\circ. \]</div>
       <div class="m-step">\[ \text{Principal value: } u = \sin^{-1}(-0.8333) \approx -56.44^\circ \]</div>
-      <div class="m-step">\[ \text{Negative sine means Q3 and Q4. Valid values in domain:} \]</div>
+      <div class="m-step">Negative sine means Q3 and Q4. Valid values in domain:</div>
       <div class="m-step">\[ u_1 = 180^\circ - (-56.44^\circ) = 236.44^\circ \]</div>
       <div class="m-step">\[ u_2 = 360^\circ + (-56.44^\circ) = 303.56^\circ \]</div>
       <div class="m-step">\[ 2x_1 + 45^\circ = 236.44^\circ \implies 2x_1 = 191.44^\circ \implies x_1 \approx 95.72^\circ \]</div>
@@ -420,7 +430,7 @@
       <div class="m-step">\[ \tan\left(\frac{x}{2}\right) = -1.5 \]</div>
       <div class="m-step">\[ \text{Let } u = \frac{x}{2}. \text{ Domain for } u \text{ is } 0^\circ \le u \le 270^\circ. \]</div>
       <div class="m-step">\[ \text{Principal value: } u = \tan^{-1}(-1.5) \approx -56.31^\circ \]</div>
-      <div class="m-step">\[ \text{Negative tangent means Q2 and Q4. Valid value in domain:} \]</div>
+      <div class="m-step">Negative tangent means Q2 and Q4. Valid value in domain:</div>
       <div class="m-step">\[ u = 180^\circ - 56.31^\circ = 123.69^\circ \]</div>
       <div class="m-step">\[ \frac{x}{2} = 123.69^\circ \implies x = 247.38^\circ \]</div>
     </div>
@@ -439,7 +449,7 @@
     <div class="m-steps">
       <div class="m-step">\[ \text{Let } u = 2x - 3. \text{ Domain for } u \text{ is } -3 \le u \le 2\pi - 3 \approx 3.28. \]</div>
       <div class="m-step">\[ \text{Principal value: } u = \sin^{-1}(0.6) \approx 0.6435 \text{ radians} \]</div>
-      <div class="m-step">\[ \text{Positive sine means Q1 and Q2. Valid values in domain:} \]</div>
+      <div class="m-step">Positive sine means Q1 and Q2. Valid values in domain:</div>
       <div class="m-step">\[ u_1 \approx 0.6435 \]</div>
       <div class="m-step">\[ u_2 = \pi - 0.6435 \approx 2.498 \]</div>
       <div class="m-step">\[ 2x_1 - 3 = 0.6435 \implies 2x_1 = 3.6435 \implies x_1 \approx 1.82 \]</div>
@@ -465,7 +475,7 @@
       <div class="m-step">\[ \text{Divide both sides by } \cos x \text{ (since } \cos x \ne 0\text{):} \]</div>
       <div class="m-step">\[ 4\tan x = 1 \implies \tan x = 0.25 \]</div>
       <div class="m-step">\[ x = \tan^{-1}(0.25) \approx 14.04^\circ \]</div>
-      <div class="m-step">\[ \text{Positive tangent means Q1 and Q3.} \]</div>
+      <div class="m-step">Positive tangent means Q1 and Q3.</div>
       <div class="m-step">\[ x_1 \approx 14.04^\circ \]</div>
       <div class="m-step">\[ x_2 = 180^\circ + 14.04^\circ = 194.04^\circ \]</div>
     </div>
@@ -476,7 +486,7 @@
       <div class="m-step">\[ 3\sin x = -4\cos x \]</div>
       <div class="m-step">\[ \tan x = -\frac{4}{3} \approx -1.333 \]</div>
       <div class="m-step">\[ \text{Principal value: } x = \tan^{-1}(-1.333) \approx -53.13^\circ \]</div>
-      <div class="m-step">\[ \text{Negative tangent means Q2 and Q4.} \]</div>
+      <div class="m-step">Negative tangent means Q2 and Q4.</div>
       <div class="m-step">\[ x_1 = 180^\circ - 53.13^\circ = 126.87^\circ \]</div>
       <div class="m-step">\[ x_2 = 360^\circ - 53.13^\circ = 306.87^\circ \]</div>
     </div>
@@ -486,7 +496,7 @@
     <div class="m-steps">
       <div class="m-step">\[ 5\sin x = 3\cos x \implies \tan x = 0.6 \]</div>
       <div class="m-step">\[ x = \tan^{-1}(0.6) \approx 30.96^\circ \]</div>
-      <div class="m-step">\[ \text{Positive tangent means Q1 and Q3.} \]</div>
+      <div class="m-step">Positive tangent means Q1 and Q3.</div>
       <div class="m-step">\[ x_1 \approx 30.96^\circ \]</div>
       <div class="m-step">\[ x_2 = 180^\circ + 30.96^\circ = 210.96^\circ \]</div>
     </div>
@@ -497,7 +507,7 @@
       <div class="m-step">\[ 5\cos 2x = 4\sin 2x \implies \tan 2x = 1.25 \]</div>
       <div class="m-step">\[ \text{Domain for } 2x \text{ is } 0^\circ \le 2x \le 720^\circ. \]</div>
       <div class="m-step">\[ 2x = \tan^{-1}(1.25) \approx 51.34^\circ \]</div>
-      <div class="m-step">\[ \text{Positive tangent means Q1 and Q3.} \]</div>
+      <div class="m-step">Positive tangent means Q1 and Q3.</div>
       <div class="m-step">\[ 2x_1 \approx 51.34^\circ \implies x_1 \approx 25.67^\circ \]</div>
       <div class="m-step">\[ 2x_2 = 180^\circ + 51.34^\circ = 231.34^\circ \implies x_2 \approx 115.67^\circ \]</div>
       <div class="m-step">\[ 2x_3 = 360^\circ + 51.34^\circ = 411.34^\circ \implies x_3 \approx 205.67^\circ \]</div>
@@ -513,7 +523,7 @@
       <div class="m-step">\[ 4\sin(2x - 0.4) = 5\cos(2x - 0.4) \implies \tan(2x - 0.4) = \frac{5}{4} = 1.25 \]</div>
       <div class="m-step">\[ \text{Let } u = 2x - 0.4. \text{ For } 0 \le x \le \pi, \text{ domain for } u \text{ is } -0.4 \le u \le 2\pi - 0.4 \approx 5.883. \]</div>
       <div class="m-step">\[ u = \tan^{-1}(1.25) \approx 0.896 \text{ radians} \]</div>
-      <div class="m-step">\[ \text{Positive tangent means Q1 and Q3. Valid values in domain:} \]</div>
+      <div class="m-step">Positive tangent means Q1 and Q3. Valid values in domain:</div>
       <div class="m-step">\[ u_1 \approx 0.896 \]</div>
       <div class="m-step">\[ u_2 = \pi + 0.896 \approx 4.038 \]</div>
       <div class="m-step">\[ 2x_1 - 0.4 = 0.896 \implies 2x_1 = 1.296 \implies x_1 \approx 0.648 \]</div>
@@ -702,7 +712,7 @@
 <section class="problem-section">
   <h2 class="section-heading">10. f(x) = sin x for 0 ≤ x ≤ π. g(x) = 2x - 1 for x ∈ ℝ. Solve gf(x) = 0.5.</h2>
   <div class="problem" id="p-10-10">
-    <p class="question">10. \( gf(x) = 0.5 \)</p>
+    <p class="question">10. gf(x) = 0.5</p>
     <div class="m-steps">
       <div class="m-step">\[ gf(x) = g(\sin x) = 2\sin x - 1 \]</div>
       <div class="m-step">\[ 2\sin x - 1 = 0.5 \implies 2\sin x = 1.5 \implies \sin x = 0.75 \]</div>

@@ -28,7 +28,8 @@
       processEscapes: true
     },
     options: {
-      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
+      enableMenu: false
     }
     };
     </script>
@@ -64,6 +65,15 @@
     <!-- Dynamic Content Hero Banner Area Section Module Block -->
       <div class="wrap hero">
         <div>
+          <div class="crumbs">
+            <a href="/">Home</a> /
+            <a href="/o-level/additional-math/solution-manual.html"
+              >Additional Mathematics /</a
+            >
+            <a href="/o-level/additional-math/chapter-10-permutations-and-combinations.html"
+              >Chapter 10</a
+            >
+          </div>
           <h1>9.5: Trigonometric Graphs and Absolute Values</h1>
           <h2><h2>Sketching, finding ranges, and solving modulus equations</h2></h2>
           <p>
@@ -160,7 +170,7 @@
     <p class="question">1a. \( f(x) = |\tan x| \)</p>
     <div class="m-steps">
       <div class="m-step">\[ \text{Graph description: Sketch the standard } y = \tan x \text{ graph. Reflect all negative parts (the portion between 90° and 180°, and between 270° and 360°) above the x-axis.} \]</div>
-      <div class="m-step">\[ \text{The asymptotes remain at } x = 90° \text{ and } x = 270°. \text{ The roots remain at } x = 0°, 180°, 360°. \]</div>
+      <div class="m-step">The asymptotes remain at  x = 90°  and  x = 270°.  The roots remain at  x = 0°, 180°, 360°.</div>
       <div class="m-step">\[ \text{Range: } f(x) \ge 0 \text{ or } [0, \infty) \]</div>
     </div>
   </div>
@@ -181,14 +191,14 @@
   <div class="problem" id="p-1-1d">
     <p class="question">1d. \( f(x) = \sin x \)</p>
     <div class="m-steps">
-      <div class="m-step">\[ \text{Graph description: Sketch the standard sine wave for one full period.} \]</div>
+      <div class="m-step">Graph description: Sketch the standard sine wave for one full period.</div>
       <div class="m-step">\[ \text{Range: } -1 \le f(x) \le 1 \text{ or } [-1, 1] \]</div>
     </div>
   </div>
   <div class="problem" id="p-1-1e">
     <p class="question">1e. \( f(x) = 2\cos x \)</p>
     <div class="m-steps">
-      <div class="m-step">\[ \text{Graph description: Sketch a cosine wave with an amplitude of 2. Maximum is 2, minimum is -2.} \]</div>
+      <div class="m-step">Graph description: Sketch a cosine wave with an amplitude of 2. Maximum is 2, minimum is -2.</div>
       <div class="m-step">\[ \text{Range: } -2 \le f(x) \le 2 \text{ or } [-2, 2] \]</div>
     </div>
   </div>
@@ -204,7 +214,7 @@
     <div class="m-steps">
       <div class="m-step">\[ \text{Since } -1 \le \sin x \le 1\text{, then } -3 \le \sin x - 2 \le -1. \]</div>
       <div class="m-step">\[ \text{Because the expression inside the absolute value is always negative } |\sin x - 2| = 2 - \sin x. \]</div>
-      <div class="m-step">\[ \text{Graph description: Shift the standard sine graph down by 2 units, then reflect the entire graph above the x-axis.} \]</div>
+      <div class="m-step">Graph description: Shift the standard sine graph down by 2 units, then reflect the entire graph above the x-axis.</div>
       <div class="m-step">\[ \text{Range: Minimum occurs when } \sin x = 1 \text{ (gives } |1-2|=1\text{), maximum when } \sin x = -1 \text{ (gives } |-1-2|=3\text{).} \]</div>
       <div class="m-step">\[ \text{Range: } 1 \le f(x) \le 3 \text{ or } [1, 3] \]</div>
     </div>
@@ -231,14 +241,14 @@
   <div class="problem" id="p-2-2a">
     <p class="question">2a. \( \text{Sketch } y = 2\sin x - 1 \text{ for } 0° \le x \le 180° \)</p>
     <div class="m-steps">
-      <div class="m-step">\[ \text{Key points: At } x=0, y = -1. \text{ At } x=90°, y = 2(1)-1 = 1. \text{ At } x=180°, y = -1. \]</div>
-      <div class="m-step">\[ \text{The graph is a single sine wave 'hump' shifted down by 1 unit.} \]</div>
+      <div class="m-step">Key points: At  x=0, y = -1.  At  x=90°, y = 2(1)-1 = 1.  At  x=180°, y = -1.</div>
+      <div class="m-step">The graph is a single sine wave &#x27;hump&#x27; shifted down by 1 unit.</div>
     </div>
   </div>
   <div class="problem" id="p-2-2b">
     <p class="question">2b. \( \text{Sketch } y = |2\sin x - 1| \text{ for } 0° \le x \le 180° \)</p>
     <div class="m-steps">
-      <div class="m-step">\[ \text{Take the graph from 2a and reflect the portion where } y < 0 \text{ (the parts near } 0° \text{ and } 180°\text{) above the x-axis.} \]</div>
+      <div class="m-step">Take the graph from 2a and reflect the portion where  y &lt; 0  (the parts near  0°  and  180°) above the x-axis.</div>
       <div class="m-step">\[ \text{The roots of this new graph are where } 2\sin x - 1 = 0 \implies \sin x = 0.5 \implies x = 30°, 150°. \]</div>
     </div>
   </div>
@@ -247,8 +257,8 @@
     <div class="m-steps">
       <div class="m-step">\[ \text{Algebraic method: } 2\sin x - 1 = 0.5 \implies 2\sin x = 1.5 \implies \sin x = 0.75. \text{ This gives 2 solutions (one in Q1, one in Q2).} \]</div>
       <div class="m-step">\[ \text{Or } 2\sin x - 1 = -0.5 \implies 2\sin x = 0.5 \implies \sin x = 0.25. \text{ This gives 2 more solutions.} \]</div>
-      <div class="m-step">\[ \text{Graphical method: Draw the horizontal line } y = 0.5 \text{ on the graph from 2b. It intersects the 'W' shape exactly 4 times.} \]</div>
-      <div class="m-step">\[ \text{Number of solutions: } 4 \]</div>
+      <div class="m-step">Graphical method: Draw the horizontal line  y = 0.5  on the graph from 2b. It intersects the &#x27;W&#x27; shape exactly 4 times.</div>
+      <div class="m-step">Number of solutions:  4</div>
     </div>
   </div>
 </section>
@@ -257,8 +267,8 @@
   <div class="problem" id="p-3-3a">
     <p class="question">3a. \( \text{Sketch } y = 2 + 5\cos x \text{ for } 0° \le x \le 180° \)</p>
     <div class="m-steps">
-      <div class="m-step">\[ \text{Key points: At } x=0, y = 2+5 = 7. \text{ At } x=90°, y = 2+0 = 2. \text{ At } x=180°, y = 2-5 = -3. \]</div>
-      <div class="m-step">\[ \text{The graph is a curve starting at (0,7), passing through (90°, 2), and ending at (180°, -3).} \]</div>
+      <div class="m-step">Key points: At  x=0, y = 2+5 = 7.  At  x=90°, y = 2+0 = 2.  At  x=180°, y = 2-5 = -3.</div>
+      <div class="m-step">The graph is a curve starting at (0,7), passing through (90°, 2), and ending at (180°, -3).</div>
     </div>
   </div>
   <div class="problem" id="p-3-3b">
@@ -272,7 +282,7 @@
     <div class="m-steps">
       <div class="m-step">\[ \text{Set } 2+5\cos x = 1 \implies 5\cos x = -1 \implies \cos x = -0.2. \text{ Since } \cos x \text{ is negative, this gives 1 solution in the interval (Q2).} \]</div>
       <div class="m-step">\[ \text{Set } 2+5\cos x = -1 \implies 5\cos x = -3 \implies \cos x = -0.6. \text{ This gives 1 solution in the interval (Q2).} \]</div>
-      <div class="m-step">\[ \text{Number of solutions: } 2 \]</div>
+      <div class="m-step">Number of solutions:  2</div>
     </div>
   </div>
 </section>
@@ -281,8 +291,8 @@
   <div class="problem" id="p-4-4a">
     <p class="question">4a. \( \text{Sketch } y = 2 + 3\cos x \text{ for } 0° \le x \le 180° \)</p>
     <div class="m-steps">
-      <div class="m-step">\[ \text{Key points: At } x=0, y = 5. \text{ At } x=90°, y = 2. \text{ At } x=180°, y = -1. \]</div>
-      <div class="m-step">\[ \text{The graph is a smooth curve connecting these points.} \]</div>
+      <div class="m-step">Key points: At  x=0, y = 5.  At  x=90°, y = 2.  At  x=180°, y = -1.</div>
+      <div class="m-step">The graph is a smooth curve connecting these points.</div>
     </div>
   </div>
   <div class="problem" id="p-4-4b">
@@ -296,7 +306,7 @@
     <div class="m-steps">
       <div class="m-step">\[ \text{Solve } 2+3\sin 2x = 1 \implies \sin 2x = -1/3. \text{ For } 0° \le 2x \le 360°\text{, this yields 2 solutions.} \]</div>
       <div class="m-step">\[ \text{Solve } 2+3\sin 2x = -1 \implies \sin 2x = -1. \text{ This yields 1 solution (} 2x=270° \implies x=135°\text{).} \]</div>
-      <div class="m-step">\[ \text{Total number of solutions: } 3 \]</div>
+      <div class="m-step">Total number of solutions:  3</div>
     </div>
   </div>
 </section>
@@ -309,7 +319,7 @@
       <div class="m-step">\[ \text{Since } \cos x \ge 0 \text{ in Q1 and Q4, we only look for intersections there.} \]</div>
       <div class="m-step">\[ \text{In Q1 } \tan x = \cos x \implies \sin x = \cos^2 x = 1 - \sin^2 x \implies \sin^2 x + \sin x - 1 = 0 \implies \sin x = \frac{\sqrt{5}-1}{2} \approx 0.618. \text{ (1 root)} \]</div>
       <div class="m-step">\[ \text{In Q4 } -\tan x = \cos x \implies -\sin x = \cos^2 x. \text{ Let } u = \sin x \text{ (u < 0) } -u = 1 - u^2 \implies u^2 - u - 1 = 0 \implies u = \frac{1 - \sqrt{5}}{2} \approx -0.618. \text{ (1 root)} \]</div>
-      <div class="m-step">\[ \text{Number of roots: } 2 \]</div>
+      <div class="m-step">Number of roots:  2</div>
     </div>
   </div>
 </section>
@@ -338,7 +348,7 @@
       <div class="m-step">\[ \text{In Q1 and Q4 } 0.5 + \sin x \ge 0 \text{ is mostly true except for a small part in Q4.} \]</div>
       <div class="m-step">\[ \text{Case 1: } 0.5 + \sin x = \cos x \implies \cos x - \sin x = 0.5 \implies \sqrt{2}\cos(x+45°) = 0.5. \text{ This yields 1 valid solution in Q1.} \]</div>
       <div class="m-step">\[ \text{Case 2: } -0.5 - \sin x = \cos x \implies \cos x + \sin x = -0.5 \implies \sqrt{2}\cos(x-45°) = -0.5. \text{ This yields 1 valid solution in Q4.} \]</div>
-      <div class="m-step">\[ \text{Number of roots: } 2 \]</div>
+      <div class="m-step">Number of roots:  2</div>
     </div>
   </div>
 </section>
@@ -350,7 +360,7 @@
       <div class="m-step">\[ \text{Solve algebraically: } 1 + 4\cos x = 2 + \cos x \text{ or } 1 + 4\cos x = -(2 + \cos x). \]</div>
       <div class="m-step">\[ \text{Case 1: } 3\cos x = 1 \implies \cos x = 1/3. \text{ In } [0°, 360°]\text{, this has 2 solutions.} \]</div>
       <div class="m-step">\[ \text{Case 2: } 5\cos x = -3 \implies \cos x = -0.6. \text{ In } [0°, 360°]\text{, this has 2 solutions.} \]</div>
-      <div class="m-step">\[ \text{Number of roots: } 4 \]</div>
+      <div class="m-step">Number of roots:  4</div>
     </div>
   </div>
 </section>
@@ -364,10 +374,10 @@
       <div class="m-step">\[ \text{The absolute value graph has a minimum of 0 when } \cos x = 2/3 \text{ (gives 2 roots in } [0, 2\pi]\text{).} \]</div>
       <div class="m-step">\[ \text{The graph reaches a maximum of 5 at } x = \pi \text{ (1 root).} \]</div>
       <div class="m-step">\[ \text{At } x=0 \text{ and } x=2\pi, y = |3(1)-2| = 1. \]</div>
-      <div class="m-step">\[ \text{For the horizontal line } y=k \text{ to intersect the graph exactly twice:} \]</div>
-      <div class="m-step">\[ \text{1. } k = 0 \text{ (intersects at the minimum).} \]</div>
-      <div class="m-step">\[ \text{2. } 1 < k < 5 \text{ (intersects the two steep sides of the central peak).} \]</div>
-      <div class="m-step">\[ \text{Possible values for } k: \quad k = 0 \quad \text{or} \quad 1 < k < 5 \]</div>
+      <div class="m-step">For the horizontal line  y=k  to intersect the graph exactly twice:</div>
+      <div class="m-step">1.  k = 0  (intersects at the minimum).</div>
+      <div class="m-step">2.  1 &lt; k &lt; 5  (intersects the two steep sides of the central peak).</div>
+      <div class="m-step">Possible values for  k:  k = 0  or  1 &lt; k &lt; 5</div>
     </div>
   </div>
 </section>

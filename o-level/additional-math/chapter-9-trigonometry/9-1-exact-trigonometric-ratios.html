@@ -28,7 +28,8 @@
       processEscapes: true
     },
     options: {
-      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
+      enableMenu: false
     }
     };
     </script>
@@ -64,6 +65,15 @@
     <!-- Dynamic Content Hero Banner Area Section Module Block -->
       <div class="wrap hero">
         <div>
+          <div class="crumbs">
+            <a href="/">Home</a> /
+            <a href="/o-level/additional-math/solution-manual.html"
+              >Additional Mathematics /</a
+            >
+            <a href="/o-level/additional-math/chapter-10-permutations-and-combinations.html"
+              >Chapter 10</a
+            >
+          </div>
           <h1>9.1: Exact Trigonometric Ratios</h1>
           <h2><h2>Using right-angled triangles and exact values of special angles</h2></h2>
           <p>
@@ -159,8 +169,8 @@
   <div class="problem" id="p-1-1">
     <p class="question">1. \( \text{Context: } \tan \theta = \frac{2}{3} \text{ (acute)} \)</p>
     <div class="m-steps">
-      <div class="m-step">\[ \text{Construct a right-angled triangle in Q1.} \]</div>
-      <div class="m-step">\[ \text{Opposite side} = 2, \text{ Adjacent side} = 3. \]</div>
+      <div class="m-step">Construct a right-angled triangle in Q1.</div>
+      <div class="m-step">Opposite side = 2,  Adjacent side = 3.</div>
       <div class="m-step">\[ \text{Using Pythagoras: Hypotenuse} = \sqrt{2^2 + 3^2} = \sqrt{4 + 9} = \sqrt{13} \]</div>
     </div>
   </div>
@@ -188,18 +198,18 @@
   <div class="problem" id="p-1-1d">
     <p class="question">1d. \( \sin^2 \theta + \cos^2 \theta \)</p>
     <div class="m-steps">
-      <div class="m-step">\[ \text{This is the Pythagorean identity.} \]</div>
+      <div class="m-step">This is the Pythagorean identity.</div>
       <div class="m-step">\[ \sin^2 \theta + \cos^2 \theta = 1 \]</div>
     </div>
   </div>
   <div class="problem" id="p-1-1e">
     <p class="question">1e. \( \frac{2 + \sin \theta}{3 - \cos \theta} \)</p>
     <div class="m-steps">
-      <div class="m-step">\[ \text{Substitute the exact values:} \]</div>
+      <div class="m-step">Substitute the exact values:</div>
       <div class="m-step">\[ = \frac{2 + \frac{2}{\sqrt{13}}}{3 - \frac{3}{\sqrt{13}}} \]</div>
       <div class="m-step">\[ = \frac{\frac{2\sqrt{13} + 2}{\sqrt{13}}}{\frac{3\sqrt{13} - 3}{\sqrt{13}}} \]</div>
       <div class="m-step">\[ = \frac{2(\sqrt{13} + 1)}{3(\sqrt{13} - 1)} \]</div>
-      <div class="m-step">\[ \text{Rationalise the denominator:} \]</div>
+      <div class="m-step">Rationalise the denominator:</div>
       <div class="m-step">\[ = \frac{2(\sqrt{13} + 1)(\sqrt{13} + 1)}{3(\sqrt{13} - 1)(\sqrt{13} + 1)} \]</div>
       <div class="m-step">\[ = \frac{2(13 + 2\sqrt{13} + 1)}{3(13 - 1)} \]</div>
       <div class="m-step">\[ = \frac{2(14 + 2\sqrt{13})}{3(12)} = \frac{28 + 4\sqrt{13}}{36} \]</div>
@@ -212,7 +222,7 @@
   <div class="problem" id="p-2-2">
     <p class="question">2. \( \text{Context: } \sin \theta = \frac{\sqrt{2}}{5} \text{ (acute)} \)</p>
     <div class="m-steps">
-      <div class="m-step">\[ \text{Construct a right-angled triangle in Q1.} \]</div>
+      <div class="m-step">Construct a right-angled triangle in Q1.</div>
       <div class="m-step">\[ \text{Opposite side} = \sqrt{2}, \text{ Hypotenuse} = 5. \]</div>
       <div class="m-step">\[ \text{Using Pythagoras: Adjacent} = \sqrt{5^2 - (\sqrt{2})^2} = \sqrt{25 - 2} = \sqrt{23} \]</div>
     </div>
@@ -263,8 +273,8 @@
   <div class="problem" id="p-3-3">
     <p class="question">3. \( \text{Context: } \cos \theta = \frac{1}{7} \text{ (acute)} \)</p>
     <div class="m-steps">
-      <div class="m-step">\[ \text{Construct a right-angled triangle in Q1.} \]</div>
-      <div class="m-step">\[ \text{Adjacent side} = 1, \text{ Hypotenuse} = 7. \]</div>
+      <div class="m-step">Construct a right-angled triangle in Q1.</div>
+      <div class="m-step">Adjacent side = 1,  Hypotenuse = 7.</div>
       <div class="m-step">\[ \text{Using Pythagoras: Opposite} = \sqrt{7^2 - 1^2} = \sqrt{49 - 1} = \sqrt{48} = 4\sqrt{3} \]</div>
     </div>
   </div>
@@ -292,7 +302,7 @@
   <div class="problem" id="p-3-3d">
     <p class="question">3d. \( \sin^2 \theta + \cos^2 \theta \)</p>
     <div class="m-steps">
-      <div class="m-step">\[ \text{By the Pythagorean identity:} \]</div>
+      <div class="m-step">By the Pythagorean identity:</div>
       <div class="m-step">\[ \sin^2 \theta + \cos^2 \theta = 1 \]</div>
     </div>
   </div>
@@ -323,7 +333,7 @@
     <div class="m-steps">
       <div class="m-step">\[ \text{Use exact value: } \tan 60^\circ = \sqrt{3} \]</div>
       <div class="m-step">\[ = (\sqrt{3})^2 \]</div>
-      <div class="m-step">\[ = 3 \]</div>
+      <div class="m-step">= 3</div>
     </div>
   </div>
   <div class="problem" id="p-4-4c">
