@@ -23,7 +23,7 @@ const exercise99Solutions = {
             "= \\frac{\\sin^2 x + \\cos^2 x}{\\sin x \\cos x}",
             "= \\frac{1}{\\sin x \\cos x}",
             "= \\frac{1}{\\cos x} \\times \\frac{1}{\\sin x}",
-            "= \\sec x \\cosec x = \\text{RHS}"
+            "= \\sec x cosec x = \\text{RHS}"
           ]
         },
         {
@@ -34,7 +34,7 @@ const exercise99Solutions = {
             "= \\sin x + \\frac{\\cos^2 x}{\\sin x}",
             "= \\frac{\\sin^2 x + \\cos^2 x}{\\sin x}",
             "= \\frac{1}{\\sin x}",
-            "= \\cosec x = \\text{RHS}"
+            "= cosec x = \\text{RHS}"
           ]
         },
         {
@@ -93,25 +93,25 @@ const exercise99Solutions = {
         },
         {
           id: "2c",
-          question: "\\tan^2 x - \\sec^2 x + 2 = \\cosec^2 x - \\cot^2 x",
+          question: "\\tan^2 x - \\sec^2 x + 2 = cosec^2 x - \\cot^2 x",
           steps: [
             "\\text{LHS} = (\\sec^2 x - 1) - \\sec^2 x + 2",
             "= -1 + 2",
             "= 1",
-            "\\text{RHS} = \\cosec^2 x - \\cot^2 x",
-            "= \\cosec^2 x - (\\cosec^2 x - 1)",
+            "\\text{RHS} = cosec^2 x - \\cot^2 x",
+            "= cosec^2 x - (cosec^2 x - 1)",
             "= 1",
             "\\text{LHS} = \\text{RHS}"
           ]
         },
         {
           id: "2d",
-          question: "(\\cot x + \\tan x)(\\cot x - \\tan x) = \\cosec^2 x - \\sec^2 x",
+          question: "(\\cot x + \\tan x)(\\cot x - \\tan x) = cosec^2 x - \\sec^2 x",
           steps: [
             "\\text{LHS} = \\cot^2 x - \\tan^2 x",
-            "= (\\cosec^2 x - 1) - (\\sec^2 x - 1)",
-            "= \\cosec^2 x - 1 - \\sec^2 x + 1",
-            "= \\cosec^2 x - \\sec^2 x = \\text{RHS}"
+            "= (cosec^2 x - 1) - (\\sec^2 x - 1)",
+            "= cosec^2 x - 1 - \\sec^2 x + 1",
+            "= cosec^2 x - \\sec^2 x = \\text{RHS}"
           ]
         }
       ]
@@ -162,23 +162,23 @@ const exercise99Solutions = {
         },
         {
           id: "3e",
-          question: "\\frac{1 + \\tan^2 x}{\\tan x} = \\sec x \\cosec x",
+          question: "\\frac{1 + \\tan^2 x}{\\tan x} = \\sec x cosec x",
           steps: [
             "\\text{LHS} = \\frac{\\sec^2 x}{\\tan x}",
             "= \\frac{\\frac{1}{\\cos^2 x}}{\\frac{\\sin x}{\\cos x}}",
             "= \\frac{1}{\\cos^2 x} \\times \\frac{\\cos x}{\\sin x}",
             "= \\frac{1}{\\cos x \\sin x}",
             "= \\frac{1}{\\cos x} \\times \\frac{1}{\\sin x}",
-            "= \\sec x \\cosec x = \\text{RHS}"
+            "= \\sec x cosec x = \\text{RHS}"
           ]
         },
         {
           id: "3f",
-          question: "\\frac{\\sin x}{1 - \\cos^2 x} = \\cosec x",
+          question: "\\frac{\\sin x}{1 - \\cos^2 x} = cosec x",
           steps: [
             "\\text{LHS} = \\frac{\\sin x}{\\sin^2 x}",
             "= \\frac{1}{\\sin x}",
-            "= \\cosec x = \\text{RHS}"
+            "= cosec x = \\text{RHS}"
           ]
         },
         {
@@ -194,7 +194,7 @@ const exercise99Solutions = {
         },
         {
           id: "3h",
-          question: "\\frac{1 - \\sec^2 x}{1 - \\cosec^2 x} = \\tan^4 x",
+          question: "\\frac{1 - \\sec^2 x}{1 - cosec^2 x} = \\tan^4 x",
           steps: [
             "\\text{LHS} = \\frac{-\\tan^2 x}{-\\cot^2 x}",
             "= \\frac{\\tan^2 x}{\\frac{1}{\\tan^2 x}}",
@@ -239,12 +239,12 @@ const exercise99Solutions = {
       problems: [
         {
           id: "4a",
-          question: "\\frac{\\sin x}{\\cos x} + \\frac{\\cos x}{\\sin x} = \\sec x \\cosec x",
+          question: "\\frac{\\sin x}{\\cos x} + \\frac{\\cos x}{\\sin x} = \\sec x cosec x",
           steps: [
             "\\text{LHS} = \\frac{\\sin^2 x + \\cos^2 x}{\\sin x \\cos x}",
             "= \\frac{1}{\\sin x \\cos x}",
             "= \\frac{1}{\\cos x} \\times \\frac{1}{\\sin x}",
-            "= \\sec x \\cosec x = \\text{RHS}"
+            "= \\sec x cosec x = \\text{RHS}"
           ]
         },
         {
@@ -260,12 +260,12 @@ const exercise99Solutions = {
         },
         {
           id: "4c",
-          question: "\\frac{1}{1 + \\cos x} + \\frac{1}{1 - \\cos x} = 2\\cosec^2 x",
+          question: "\\frac{1}{1 + \\cos x} + \\frac{1}{1 - \\cos x} = 2cosec^2 x",
           steps: [
             "\\text{LHS} = \\frac{(1 - \\cos x) + (1 + \\cos x)}{(1 + \\cos x)(1 - \\cos x)}",
             "= \\frac{2}{1 - \\cos^2 x}",
             "= \\frac{2}{\\sin^2 x}",
-            "= 2\\cosec^2 x = \\text{RHS}"
+            "= 2cosec^2 x = \\text{RHS}"
           ]
         },
         {
@@ -294,10 +294,10 @@ const exercise99Solutions = {
         },
         {
           id: "4f",
-          question: "\\frac{\\cos x}{\\cosec x + 1} + \\frac{\\cos x}{\\cosec x - 1} = 2\\tan x",
+          question: "\\frac{\\cos x}{cosec x + 1} + \\frac{\\cos x}{cosec x - 1} = 2\\tan x",
           steps: [
-            "\\text{LHS} = \\frac{\\cos x(\\cosec x - 1) + \\cos x(\\cosec x + 1)}{(\\cosec x + 1)(\\cosec x - 1)}",
-            "= \\frac{2\\cos x \\cosec x}{\\cosec^2 x - 1}",
+            "\\text{LHS} = \\frac{\\cos x(cosec x - 1) + \\cos x(cosec x + 1)}{(cosec x + 1)(cosec x - 1)}",
+            "= \\frac{2\\cos x  x}{cosec^2 x - 1}",
             "= \\frac{2\\cos x \\left(\\frac{1}{\\sin x}\\right)}{\\cot^2 x}",
             "= \\frac{2\\cot x}{\\cot^2 x}",
             "= \\frac{2}{\\cot x}",
