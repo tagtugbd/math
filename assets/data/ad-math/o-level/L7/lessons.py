@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 
 # Define the target output directory path
-OUTPUT_DIR = Path("../../../../../o-level/additional-math/chapter-8-circle-measure")
+OUTPUT_DIR = Path("../../../../../o-level/additional-math/chapter-7-coordinate-geometry-of-circles")
 
 # Updated Master Production Blueprint Layout Template Integration
 HTML_TEMPLATE = """<!DOCTYPE html>
