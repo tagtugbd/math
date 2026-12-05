@@ -1,20 +1,9 @@
-import glob
-import html
-import json
-import os
-from pathlib import Path
-import re
-
-# Define the target output directory path
-OUTPUT_DIR = Path("../../../../../o-level/additional-math/chapter-9-trigonometry")
-
-# Updated Master Production Blueprint Layout Template Integration
-HTML_TEMPLATE = """<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{title}</title>
+    <title>8.2: Arc Length and Perimeter</title>
 
     <!-- Custom CSS File Framework -->
     <link
@@ -32,17 +21,17 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     <!-- MathJax Configuration and Script engine for rendering LaTeX -->
     <script>
-    MathJax = {{
-    tex: {{
-      inlineMath: [['\\\\(', '\\\\)']],
-      displayMath: [['\\\\[', '\\\\]']],
+    MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']],
       processEscapes: true
-    }},
-    options: {{
+    },
+    options: {
       skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
       enableMenu: false
-    }}
-    }};
+    }
+    };
     </script>
     <script id="MathJax-script" async
         src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
@@ -85,10 +74,10 @@ HTML_TEMPLATE = """<!DOCTYPE html>
               >Chapter 10</a
             >
           </div>
-          <h1>{title}</h1>
-          <h2>{hero_subtitle}</h2>
+          <h1>8.2: Arc Length and Perimeter</h1>
+          <h2><h2>Calculating arc lengths and sector perimeters using radians</h2></h2>
           <p>
-            {hero_description}
+            <p>Learn how to calculate the length of an arc and the perimeter of circular sectors and segments. This lesson covers applying the formula s = rθ, finding missing angles or radii given the arc length, and solving geometric problems involving sectors within other shapes.</p>
           </p>
           <div class="cta">
             <a class="btn" href="#topics">Browse topics</a>
@@ -175,7 +164,197 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     <!-- Primary Content Grid Flow Block Container -->
     <main>
-        <div class="study-area">{content}</div>
+        <div class="study-area"><section class="problem-section">
+  <h2 class="section-heading">1. Find, in terms of \(\pi\), the arc length of a circular sector of</h2>
+  <div class="problem" id="p-1-1a">
+    <p class="question">1a. \( \text{radius } 6\text{cm and angle } \frac{\pi}{4} \)</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Formula: } s = r\theta \]</div>
+      <div class="m-step">\[ s = 6 \times \frac{\pi}{4} \]</div>
+      <div class="m-step">\[ s = \frac{6\pi}{4} = \frac{3\pi}{2} \text{ cm} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-1-1b">
+    <p class="question">1b. \( \text{radius } 5\text{cm and angle } \frac{2\pi}{5} \)</p>
+    <div class="m-steps">
+      <div class="m-step">\[ s = 5 \times \frac{2\pi}{5} \]</div>
+      <div class="m-step">\[ s = 2\pi \text{ cm} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-1-1c">
+    <p class="question">1c. \( \text{radius } 10\text{cm and angle } \frac{3\pi}{8} \)</p>
+    <div class="m-steps">
+      <div class="m-step">\[ s = 10 \times \frac{3\pi}{8} \]</div>
+      <div class="m-step">\[ s = \frac{30\pi}{8} = \frac{15\pi}{4} \text{ cm} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-1-1d">
+    <p class="question">1d. \( \text{radius } 18\text{cm and angle } \frac{5\pi}{6} \)</p>
+    <div class="m-steps">
+      <div class="m-step">\[ s = 18 \times \frac{5\pi}{6} \]</div>
+      <div class="m-step">\[ s = 3 \times 5\pi = 15\pi \text{ cm} \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">2. Find the arc length of a circular sector of</h2>
+  <div class="problem" id="p-2-2a">
+    <p class="question">2a. radius  8cm and angle  1.2  radians</p>
+    <div class="m-steps">
+      <div class="m-step">\[ s = r\theta \]</div>
+      <div class="m-step">\[ s = 8 \times 1.2 \]</div>
+      <div class="m-step">s = 9.6  cm</div>
+    </div>
+  </div>
+  <div class="problem" id="p-2-2b">
+    <p class="question">2b. radius  2.5cm and angle  0.8  radians</p>
+    <div class="m-steps">
+      <div class="m-step">\[ s = 2.5 \times 0.8 \]</div>
+      <div class="m-step">s = 2.0  cm</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">3. Find, in radians, the angle of a circular sector of</h2>
+  <div class="problem" id="p-3-3a">
+    <p class="question">3a. radius  4cm and arc length  5cm</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Formula: } \theta = \frac{s}{r} \]</div>
+      <div class="m-step">\[ \theta = \frac{5}{4} \]</div>
+      <div class="m-step">\[ \theta = 1.25 \text{ radians} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-3-3b">
+    <p class="question">3b. radius  9cm and arc length  13.5cm</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \theta = \frac{13.5}{9} \]</div>
+      <div class="m-step">\[ \theta = 1.5 \text{ radians} \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">4. Find the perimeter of each of these circular sectors.</h2>
+  <div class="problem" id="p-4-4a">
+    <p class="question">4a. Radius  4 cm, angle  1.1  rad</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Perimeter} = 2r + s = 2r + r\theta \]</div>
+      <div class="m-step">P = 2(4) + 4(1.1)</div>
+      <div class="m-step">P = 8 + 4.4 = 12.4  cm</div>
+    </div>
+  </div>
+  <div class="problem" id="p-4-4b">
+    <p class="question">4b. Radius  8 cm, angle  2  rad</p>
+    <div class="m-steps">
+      <div class="m-step">P = 2(8) + 8(2)</div>
+      <div class="m-step">P = 16 + 16 = 32  cm</div>
+    </div>
+  </div>
+  <div class="problem" id="p-4-4c">
+    <p class="question">4c. Radius  5 cm, angle  4.2  rad</p>
+    <div class="m-steps">
+      <div class="m-step">P = 2(5) + 5(4.2)</div>
+      <div class="m-step">P = 10 + 21 = 31  cm</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">5. ABCD is a rectangle with AB = 6 cm and BC = 16 cm. O is the midpoint of BC. OAED is a sector of a circle, centre O. Find:</h2>
+  <div class="problem" id="p-5-5a">
+    <p class="question">5a. Length  AO</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Since O is the midpoint of BC } BO = \frac{16}{2} = 8 \text{ cm.} \]</div>
+      <div class="m-step">In right-angled triangle  ABO:</div>
+      <div class="m-step">\[ AO^2 = AB^2 + BO^2 \]</div>
+      <div class="m-step">\[ AO^2 = 6^2 + 8^2 = 36 + 64 = 100 \]</div>
+      <div class="m-step">AO = 10  cm</div>
+    </div>
+  </div>
+  <div class="problem" id="p-5-5b">
+    <p class="question">5b. Angle  AOD,  in radians</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{In } \triangle ABO, \text{ let } \angle AOB = \alpha. \]</div>
+      <div class="m-step">\[ \tan \alpha = \frac{6}{8} = 0.75 \implies \alpha \approx 0.6435 \text{ rad} \]</div>
+      <div class="m-step">\[ \text{By symmetry } \angle DOC = \alpha. \]</div>
+      <div class="m-step">\[ \angle AOD = \pi - 2\alpha \quad (\text{angles on a straight line}) \]</div>
+      <div class="m-step">\[ \angle AOD = \pi - 2(0.6435) \approx 3.1416 - 1.2870 = 1.8546 \text{ rad} \]</div>
+      <div class="m-step">\[ \approx 1.85 \text{ rad (3 s.f.)} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-5-5c">
+    <p class="question">5c. Perimeter of the shaded region</p>
+    <div class="m-steps">
+      <div class="m-step">The perimeter consists of  AB, BC, CD  and arc  AD.</div>
+      <div class="m-step">AB = 6  cm, BC = 16  cm, CD = 6  cm</div>
+      <div class="m-step">\[ \text{Arc } AD = r\theta = 10 \times 1.8546 = 18.546 \text{ cm} \]</div>
+      <div class="m-step">Perimeter = 6 + 16 + 6 + 18.546</div>
+      <div class="m-step">\[ = 46.546 \approx 46.5 \text{ cm (3 s.f.)} \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">6. Find:</h2>
+  <div class="problem" id="p-6-6a">
+    <p class="question">6a. The length of arc  AB</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Radius } r = 10 \text{ cm, angle } \theta = 2.3 \text{ rad} \]</div>
+      <div class="m-step">\[ s = r\theta \]</div>
+      <div class="m-step">\[ s = 10 \times 2.3 = 23 \text{ cm} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-6-6b">
+    <p class="question">6b. The length of chord  AB</p>
+    <div class="m-steps">
+      <div class="m-step">Drop a perpendicular from  O  to  AB  to bisect it.</div>
+      <div class="m-step">\[ \text{Half-angle} = \frac{2.3}{2} = 1.15 \text{ rad} \]</div>
+      <div class="m-step">\[ \text{Half-chord} = 10\sin(1.15) \]</div>
+      <div class="m-step">\[ \text{Chord } AB = 2 \times 10\sin(1.15) = 20\sin(1.15) \]</div>
+      <div class="m-step">\[ = 20 \times 0.91276 \approx 18.255 \text{ cm} \]</div>
+      <div class="m-step">\[ \approx 18.3 \text{ cm (3 s.f.)} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-6-6c">
+    <p class="question">6c. The perimeter of the shaded segment</p>
+    <div class="m-steps">
+      <div class="m-step">Perimeter = Arc  AB + Chord  AB</div>
+      <div class="m-step">P = 23 + 18.255</div>
+      <div class="m-step">\[ P = 41.255 \approx 41.3 \text{ cm (3 s.f.)} \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">7. Triangle EFG is isosceles with EG = FG = 16cm. GH is an arc of a circle, centre F, with angle HFG = 0.85 radians. Find:</h2>
+  <div class="problem" id="p-7-7a">
+    <p class="question">7a. The length of arc  GH</p>
+    <div class="m-steps">
+      <div class="m-step">Arc  GH  is part of a circle with centre  F  and radius  FG = 16.</div>
+      <div class="m-step">\[ s = r\theta \]</div>
+      <div class="m-step">\[ s = 16 \times 0.85 = 13.6 \text{ cm} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-7-7b">
+    <p class="question">7b. The length of  EF</p>
+    <div class="m-steps">
+      <div class="m-step">Drop a perpendicular from  G  to  EF  to meet at  M.</div>
+      <div class="m-step">\[ \text{In right } \triangle GMF, \cos(0.85) = \frac{FM}{FG} \]</div>
+      <div class="m-step">\[ FM = 16\cos(0.85) \approx 16 \times 0.65998 = 10.5597 \text{ cm} \]</div>
+      <div class="m-step">\[ \text{Since } \triangle EFG \text{ is isosceles } EF = 2 \times FM \]</div>
+      <div class="m-step">\[ EF = 2 \times 10.5597 = 21.1194 \approx 21.1 \text{ cm (3 s.f.)} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-7-7c">
+    <p class="question">7c. The perimeter of the shaded region</p>
+    <div class="m-steps">
+      <div class="m-step">The shaded region is bounded by  EH,  arc  GH,  and  EG.</div>
+      <div class="m-step">HF = FG = 16  cm (radii of the sector)</div>
+      <div class="m-step">EH = EF - HF = 21.1194 - 16 = 5.1194  cm</div>
+      <div class="m-step">Arc  GH = 13.6  cm</div>
+      <div class="m-step">EG = 16  cm</div>
+      <div class="m-step">Perimeter = 5.1194 + 13.6 + 16 = 34.7194</div>
+      <div class="m-step">\[ \approx 34.7 \text{ cm (3 s.f.)} \]</div>
+    </div>
+  </div>
+</section>
+</div>
     </main>
 
     <!-- Permanent Brand Site Footer Area Component -->
@@ -403,297 +582,3 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     ></script>
 </body>
 </html>
-"""
-
-
-def parse_js_file(file_path):
-    """
-    Extracts the JSON-like object from a JS file using a
-    string-aware character scanner so that LaTeX contents such as
-    '\\text{Amplitude: }' or URLs like 'http://x' are never corrupted.
-    """
-    with open(file_path, 'r', encoding='utf-8') as f:
-        content = f.read()
-
-    start_idx = content.find('{')
-    end_idx = content.rfind('}')
-    if start_idx == -1 or end_idx == -1:
-        raise ValueError(f"Could not find JSON object in {file_path}")
-
-    js = content[start_idx:end_idx + 1]
-    out = []
-    i, n = 0, len(js)
-
-    while i < n:
-        ch = js[i]
-
-        # ---------- string literal: copy verbatim, normalise to double quotes ----------
-        if ch in ('"', "'"):
-            q = ch
-            out.append('"')
-            i += 1
-            while i < n:
-                c = js[i]
-                if c == '\\':                       # keep escape pair as-is
-                    out.append(js[i:i + 2])
-                    i += 2
-                    continue
-                if c == q:                          # end of string
-                    out.append('"')
-                    i += 1
-                    break
-                if c == '"':
-                    out.append('\\"')
-                elif c == '\n':
-                    out.append('\\n')
-                elif c == '\r':
-                    out.append('\\r')
-                elif c == '\t':
-                    out.append('\\t')
-                else:
-                    out.append(c)
-                i += 1
-            continue
-
-        # ---------- line comment (only outside strings) ----------
-        if ch == '/' and i + 1 < n and js[i + 1] == '/':
-            while i < n and js[i] != '\n':
-                i += 1
-            continue
-
-        # ---------- block comment ----------
-        if ch == '/' and i + 1 < n and js[i + 1] == '*':
-            i += 2
-            while i + 1 < n and not (js[i] == '*' and js[i + 1] == '/'):
-                i += 1
-            i += 2
-            continue
-
-        # ---------- unquoted key detection:   { word :   or   , word : ----------
-        if ch in '{,':
-            j = i + 1
-            while j < n and js[j].isspace():
-                j += 1
-            k = j
-            while k < n and (js[k].isalnum() or js[k] in '_$'):
-                k += 1
-            m = k
-            while m < n and js[m].isspace():
-                m += 1
-            if k > j and m < n and js[m] == ':':
-                out.append(ch)                       # { or ,
-                out.append(js[i + 1:j])              # whitespace after { or ,
-                out.append('"' + js[j:k] + '"')      # quoted key
-                out.append(js[k:m + 1])              # whitespace + colon
-                i = m + 1
-                continue
-
-        out.append(ch)
-        i += 1
-
-    cleaned = ''.join(out)
-    cleaned = re.sub(r',(\s*[\]}])', r'\1', cleaned)   # strip trailing commas
-
-    try:
-        return json.loads(cleaned)
-    except json.JSONDecodeError as e:
-        pos = e.pos
-        print(f"Error parsing {file_path}: {e}")
-        print(f"  Context: ...{cleaned[max(0, pos - 60):pos]}|>>|{cleaned[pos:pos + 60]}...")
-        raise
-
-
-def needs_math(text):
-  """
-    Returns True if the string contains math expressions or LaTeX commands
-    that need MathJax rendering, and False for plain text / simple labels.
-    """
-  if not text:
-    return False
-
-  # Remove \text{...} blocks so plain English labels don't trigger MathJax
-  stripped = re.sub(r"\\text\{[^}]*\}", "", text)
-
-  # Remove spacing/formatting commands
-  for spacing_cmd in ["\\quad", "\\qquad", "\\,", "\\;", "\\!", "\\ "]:
-    stripped = stripped.replace(spacing_cmd, "")
-
-  stripped = stripped.strip()
-  if not stripped:
-    return False
-
-  complex_math_indicators = [
-          '\\frac', '\\sqrt', '\\sum', '\\int', '\\lim',
-          '\\log', '\\ln', '\\exp',
-          '\\sin', '\\cos', '\\tan', '\\csc', '\\sec', '\\cot',
-          '\\arcsin', '\\arccos', '\\arctan',
-          '\\sinh', '\\cosh', '\\tanh',
-          '\\pmatrix', '\\binom',
-          '\\times', '\\div', '\\pm', '\\mp', '\\cdot',
-          '\\le', '\\ge', '\\leq', '\\geq', '\\neq', '\\approx', '\\equiv',
-          '\\infty', '\\in', '\\notin', '\\cup', '\\cap', '\\subset', '\\mathbb',
-          '\\theta', '\\pi', '\\alpha', '\\beta', '\\gamma', '\\phi',
-          '^', '_'
-      ]
-
-  return any(indicator in stripped for indicator in complex_math_indicators)
-
-def clean_plain_text(text):
-    """Strips outer/inner \text{...} and spacing commands for clean plain text display."""
-    if not text:
-        return ""
-    # Replace \text{content} with content
-    cleaned = re.sub(r'\\text\{([^}]*)\}', r'\1', text)
-    # Remove leading/inline spacing commands
-    for spacing_cmd in ['\\quad', '\\qquad', '\\,', '\\;', '\\!']:
-        cleaned = cleaned.replace(spacing_cmd, '')
-    return cleaned.strip()
-
-def generate_html(data, output_path):
-    content_html = ""
-
-    for section in data.get('sections', []):
-        section_num = section.get('sectionNumber', '')
-        instruction = section.get('instruction', '')
-
-        content_html += f'<section class="problem-section">\n'
-        content_html += f'  <h2 class="section-heading">{section_num}. {html.escape(str(instruction))}</h2>\n'
-
-        for problem in section.get('problems', []):
-            prob_id = problem.get('id', '')
-            question = problem.get('question', '')
-            steps = problem.get('steps', [])
-
-            content_html += f'  <div class="problem" id="p-{section_num}-{html.escape(str(prob_id))}">\n'
-            
-            # Question rendering
-            if needs_math(question):
-                content_html += f'    <p class="question">{html.escape(str(prob_id))}. \\( {question} \\)</p>\n'
-            else:
-                cleaned_q = clean_plain_text(str(question))
-                content_html += f'    <p class="question">{html.escape(str(prob_id))}. {html.escape(cleaned_q)}</p>\n'
-
-            if steps:
-                content_html += '    <div class="m-steps">\n'
-                for step in steps:
-                    step_str = step.strip()
-                    
-                    # If it doesn't need complex MathJax, render as clean normal text!
-                    if not needs_math(step_str):
-                        cleaned_step = clean_plain_text(step_str)
-                        content_html += f'      <div class="m-step">{html.escape(cleaned_step)}</div>\n'
-                    else:
-                        # Handle layout formatting for actual complex math steps (LHS/RHS blocks)
-                        start_match = re.match(r'^([LR]HS)\s*=\s*(.*)', step_str)
-                        end_match = re.search(r'(.?)\s=\s*([LR]HS)(?:\s*\[a-zA-Z]+)\s$', step_str)
-
-                        if start_match:
-                            side_label = start_match.group(1)
-                            math_expression = start_match.group(2)
-                            content_html += (
-                                f'      <div class="m-step">'
-                                f'<span class="step-side-label">{side_label}</span>'
-                                f'\\[ = {math_expression} \\]'
-                                f'</div>\n'
-                            )
-                        elif end_match:
-                            math_expression = end_match.group(1)
-                            side_label = end_match.group(2)
-                            display_math = f'\\[ {math_expression} \\]' if math_expression.startswith('=') else f'\\[ = {math_expression} \\]'
-                            content_html += (
-                                f'      <div class="m-step">'
-                                f'{display_math}'
-                                f'<span class="step-side-label step-side-label-end">{side_label}</span>'
-                                f'</div>\n'
-                            )
-                        else:
-                            content_html += f'      <div class="m-step">\\[ {step_str} \\]</div>\n'
-                content_html += '    </div>\n'
-
-            content_html += '  </div>\n'
-        content_html += '</section>\n'
-
-    # Build Hero block content and write file...
-    subtitle_raw = data.get('subtitle', '')
-    desc_raw = data.get('description', '')
-    subtitle_html = f'<h2>{html.escape(subtitle_raw)}</h2>' if subtitle_raw else ''
-    desc_html = f'<p>{html.escape(desc_raw)}</p>' if desc_raw else ''
-
-    final_html = HTML_TEMPLATE.format(
-        title=html.escape(data.get('title', 'Math Solutions')),
-        hero_subtitle=subtitle_html,
-        hero_description=desc_html,
-        content=content_html
-    )
-
-    with open(output_path, 'w', encoding='utf-8') as f:
-        f.write(final_html)
-    print(f"✅ Generated: {output_path}")
-
-def slugify(text):
-    """Turn 'Trigonometric Graphs and Absolute Values' →
-       'trigonometric-graphs-and-absolute-values'.
-       Dots also become hyphens, so '9.5' → '9-5'."""
-    text = text.lower().strip()
-    text = re.sub(r'[^\w\s.-]', '', text)   # keep letters/digits/dot/hyphen
-    text = re.sub(r'[\s_.]+', '-', text)    # spaces, underscores, AND dots → hyphen
-    text = re.sub(r'-{2,}', '-', text)      # collapse repeated hyphens
-    return text.strip('-')
-
-
-def make_output_filename(js_file, title):
-    """
-    Build the output filename from the JS filename prefix + slugified title,
-    combined with the target OUTPUT_DIR path.
-    """
-    base_raw = re.sub(r'-data\.js$', '', js_file, flags=re.I).strip()
-    base = slugify(base_raw)
-
-    title_body = re.sub(r'^\s*[\d.]+\s*[:\-–—.]?\s*', '', title or '')
-    slug = slugify(title_body)
-
-    if base and slug:
-        filename = f"{base}-{slug}.html"
-    elif base:
-        filename = f"{base}.html"
-    elif slug:
-        filename = f"{slug}.html"
-    else:
-        filename = "untitled.html"
-
-    return OUTPUT_DIR / filename
-
-
-def main():
-    # Ensure the output directory structure exists before writing files
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-
-    js_files = sorted(glob.glob('*-data.js'))
-    if not js_files:
-        print("❌ No files matching '*-data.js' found in the current directory.")
-        return
-
-    print(f"🔍 Found {len(js_files)} data files. Processing...\n")
-
-    seen_outputs = {}
-    for js_file in js_files:
-        try:
-            data = parse_js_file(js_file)
-            title = data.get('title', 'untitled')
-            output_file = make_output_filename(js_file, title)
-
-            print(f"📄 {js_file}")
-            print(f"   parsed title : {title!r}")
-            print(f"   output file  : {output_file}")
-
-            if output_file in seen_outputs:
-                print(f"   ⚠️  collision: {output_file} already written by {seen_outputs[output_file]}")
-            seen_outputs[output_file] = js_file
-
-            generate_html(data, str(output_file))
-        except Exception as e:
-            print(f"❌ Failed to process {js_file}: {e}")
-
-
-if __name__ == "__main__":
-    main()

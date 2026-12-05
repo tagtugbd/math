@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8.3: Area of a Sector</title>
+
+    <!-- Custom CSS File Framework -->
+    <link
+      href="/assets/css/style.min.css"
+      media="print"
+      onload="
+        this.media = 'all';
+        this.onload = null;
+      "
+      rel="stylesheet"
+    />
+    <noscript>
+      <link href="/assets/css/style.min.css" rel="stylesheet" />
+    </noscript>
+
+    <!-- MathJax Configuration and Script engine for rendering LaTeX -->
+    <script>
+    MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)']],
+      displayMath: [['\\[', '\\]']],
+      processEscapes: true
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
+      enableMenu: false
+    }
+    };
+    </script>
+    <script id="MathJax-script" async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <header>
+      <div class="bar">
+        <a class="brand" href="/" aria-label="Quotient home"
+          >Quotient<i>.</i></a
+        >
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="#topics">Topics</a></li>
+            <li>
+              <a href="/o-level/additional-math/solution-manual.html"
+                >Add Math</a
+              >
+            </li>
+            <li><a href="/o-level/math-d/solution-manual.html">Math D</a></li>
+            <li>
+              <a
+                class="btn"
+                href="/o-level/additional-math/chapter-9-trigonometry.html"
+                >Start learning</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- Dynamic Content Hero Banner Area Section Module Block -->
+      <div class="wrap hero">
+        <div>
+          <div class="crumbs">
+            <a href="/">Home</a> /
+            <a href="/o-level/additional-math/solution-manual.html"
+              >Additional Mathematics /</a
+            >
+            <a href="/o-level/additional-math/chapter-10-permutations-and-combinations.html"
+              >Chapter 10</a
+            >
+          </div>
+          <h1>8.3: Area of a Sector</h1>
+          <h2><h2>Calculating sector areas and solving complex geometric problems</h2></h2>
+          <p>
+            <p>Learn how to calculate the area of a circular sector using the formula A = 1/2 r²θ. This lesson covers basic area calculations, finding missing angles or radii given the area, and solving complex multi-step problems involving shaded regions bounded by sectors and triangles.</p>
+          </p>
+          <div class="cta">
+            <a class="btn" href="#topics">Browse topics</a>
+            <a class="btn alt" href="#example">See a lesson</a>
+          </div>
+        </div>
+        <div class="plot" aria-label="Interactive unit circle showing quadrant and trigonometric ratios">
+          <div class="eq">
+            <span id="eq">θ = 45°</span><small></small>
+          </div>
+          <svg id="unitCircleSvg" viewBox="-1.35 -1.35 2.7 2.7" role="img" aria-label="Unit circle with angle and projections">
+            <!-- grid -->
+            <g stroke="#ede6de" stroke-width="0.005" stroke-dasharray="0.02 0.02">
+              <line x1="-1.3" y1="-0.5" x2="1.3" y2="-0.5" />
+              <line x1="-1.3" y1="0.5" x2="1.3" y2="0.5" />
+              <line x1="-0.5" y1="-1.3" x2="-0.5" y2="1.3" />
+              <line x1="0.5" y1="-1.3" x2="0.5" y2="1.3" />
+            </g>
+
+            <!-- quadrant tints -->
+            <rect x="0" y="-1.25" width="1.25" height="1.25" fill="#fd4239" fill-opacity="0.03" />
+            <rect x="-1.25" y="-1.25" width="1.25" height="1.25" fill="#39a8fd" fill-opacity="0.03" />
+            <rect x="-1.25" y="0" width="1.25" height="1.25" fill="#c9a227" fill-opacity="0.03" />
+            <rect x="0" y="0" width="1.25" height="1.25" fill="#3aa86b" fill-opacity="0.03" />
+
+            <g font-family="STIX Two Text, serif" font-size="0.22" font-weight="600" fill="#5c4e4d" opacity="0.35" text-anchor="middle" dominant-baseline="middle">
+              <text x="0.65" y="-0.65">All</text>
+              <text x="-0.65" y="-0.65">Sin</text>
+              <text x="-0.65" y="0.65">Tan</text>
+              <text x="0.65" y="0.65">Cos</text>
+            </g>
+
+            <!-- axes -->
+            <g stroke="#1a1514" stroke-width="0.015">
+              <line x1="-1.25" y1="0" x2="1.25" y2="0" />
+              <line x1="0" y1="1.25" x2="0" y2="-1.25" />
+            </g>
+
+            <!-- unit circle -->
+            <circle cx="0" cy="0" r="1" fill="none" stroke="#1a1514" stroke-width="0.012" />
+
+            <!-- ticks -->
+            <g font-family="STIX Two Text, serif" font-size="0.07" fill="#5c4e4d" text-anchor="middle">
+              <text x="1.1" y="0.13">1</text>
+              <text x="-1.1" y="0.13">−1</text>
+              <text x="-0.1" y="-1.06">1</text>
+              <text x="-0.1" y="1.14">−1</text>
+              <text x="1.28" y="-0.04" font-size="0.08">0 / 2π</text>
+              <text x="0" y="-1.3" font-size="0.08">½π</text>
+              <text x="-1.3" y="-0.04" font-size="0.08">π</text>
+              <text x="0" y="1.34" font-size="0.08">1.5π</text>
+            </g>
+
+            <!-- angle sector -->
+            <path id="angleArc" fill="rgba(253,66,57,0.12)" stroke="#fd4239" stroke-width="0.01" />
+
+            <!-- projections -->
+            <line id="cosLine" x1="0" y1="0" x2="1" y2="0" stroke="#39a8fd" stroke-width="0.022" stroke-linecap="round" />
+            <line id="sinLine" x1="1" y1="0" x2="1" y2="-1" stroke="#3aa86b" stroke-width="0.022" stroke-linecap="round" />
+            <line id="hypLine" x1="0" y1="0" x2="1" y2="-1" stroke="#1a1514" stroke-width="0.014" />
+
+            <!-- moving point -->
+            <g id="pt">
+              <circle id="pointP" cx="1" cy="0" r="0.045" fill="#39a8fd" stroke="#1a1514" stroke-width="0.015" />
+              <text id="pointLabel" x="1.08" y="-0.08" font-family="STIX Two Text, serif" font-style="italic" font-size="0.075" fill="#1a1514">P(1.00, 0.00)</text>
+            </g>
+
+            <text id="angleArcText" x="0.25" y="-0.1" font-family="STIX Two Text, serif" font-size="0.075" fill="#fd4239" font-style="italic">θ</text>
+          </svg>
+
+          <div class="ctrl">
+            <label for="angleSlider">θ</label>
+            <input id="angleSlider" type="range" min="0" max="360" step="1" value="45" />
+            <output id="angleDisplay">45°</output>
+
+            <label for="unitToggle" style="margin-left:auto">unit</label>
+            <select id="unitToggle" style="font-family:inherit;font-size:14px;background:transparent;border:1px solid var(--grid);border-radius:6px;padding:2px 6px;color:var(--ink)">
+              <option value="deg">deg</option>
+              <option value="rad">rad</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+    <!-- Primary Content Grid Flow Block Container -->
+    <main>
+        <div class="study-area"><section class="problem-section">
+  <h2 class="section-heading">1. Find, in terms of \(\pi\), the area of a circular sector of</h2>
+  <div class="problem" id="p-1-1a">
+    <p class="question">1a. \( \text{radius } 6\text{cm and angle } \frac{\pi}{3} \)</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Formula: } A = \frac{1}{2}r^2\theta \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}(6)^2\left(\frac{\pi}{3}\right) \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}(36)\left(\frac{\pi}{3}\right) = 18\left(\frac{\pi}{3}\right) \]</div>
+      <div class="m-step">\[ A = 6\pi \text{ cm}^2 \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-1-1b">
+    <p class="question">1b. \( \text{radius } 15\text{cm and angle } \frac{3\pi}{5} \)</p>
+    <div class="m-steps">
+      <div class="m-step">\[ A = \frac{1}{2}(15)^2\left(\frac{3\pi}{5}\right) \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}(225)\left(\frac{3\pi}{5}\right) = \frac{675\pi}{10} \]</div>
+      <div class="m-step">\[ A = \frac{135\pi}{2} \text{ cm}^2 \text{ (or } 67.5\pi \text{ cm}^2) \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-1-1c">
+    <p class="question">1c. \( \text{radius } 10\text{cm and angle } \frac{7\pi}{10} \)</p>
+    <div class="m-steps">
+      <div class="m-step">\[ A = \frac{1}{2}(10)^2\left(\frac{7\pi}{10}\right) \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}(100)\left(\frac{7\pi}{10}\right) = 50\left(\frac{7\pi}{10}\right) \]</div>
+      <div class="m-step">\[ A = 35\pi \text{ cm}^2 \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-1-1d">
+    <p class="question">1d. \( \text{radius } 9\text{cm and angle } \frac{5\pi}{6} \)</p>
+    <div class="m-steps">
+      <div class="m-step">\[ A = \frac{1}{2}(9)^2\left(\frac{5\pi}{6}\right) \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}(81)\left(\frac{5\pi}{6}\right) = \frac{405\pi}{12} \]</div>
+      <div class="m-step">\[ A = \frac{135\pi}{4} \text{ cm}^2 \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">2. Find the area of a circular sector of</h2>
+  <div class="problem" id="p-2-2a">
+    <p class="question">2a. radius  4cm and angle  1.3  radians</p>
+    <div class="m-steps">
+      <div class="m-step">\[ A = \frac{1}{2}r^2\theta \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}(4)^2(1.3) \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}(16)(1.3) = 8 \times 1.3 \]</div>
+      <div class="m-step">\[ A = 10.4 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-2-2b">
+    <p class="question">2b. radius  3.8cm and angle  0.6  radians</p>
+    <div class="m-steps">
+      <div class="m-step">\[ A = \frac{1}{2}(3.8)^2(0.6) \]</div>
+      <div class="m-step">\[ A = 0.5 \times 14.44 \times 0.6 \]</div>
+      <div class="m-step">\[ A = 4.332 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">3. Find, in radians, the angle of a circular sector of</h2>
+  <div class="problem" id="p-3-3a">
+    <p class="question">3a. \( \text{radius } 3\text{cm and area } 5\text{cm}^2 \)</p>
+    <div class="m-steps">
+      <div class="m-step">\[ A = \frac{1}{2}r^2\theta \implies 5 = \frac{1}{2}(3)^2\theta \]</div>
+      <div class="m-step">\[ 5 = 4.5\theta \]</div>
+      <div class="m-step">\[ \theta = \frac{5}{4.5} = \frac{10}{9} \approx 1.11 \text{ radians} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-3-3b">
+    <p class="question">3b. \( \text{radius } 7\text{cm and area } 30\text{cm}^2 \)</p>
+    <div class="m-steps">
+      <div class="m-step">\[ 30 = \frac{1}{2}(7)^2\theta \]</div>
+      <div class="m-step">\[ 30 = 24.5\theta \]</div>
+      <div class="m-step">\[ \theta = \frac{30}{24.5} = \frac{60}{49} \approx 1.22 \text{ radians} \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">4. POQ is the sector of a circle, centre O, radius 10 cm. The length of arc PQ is 8 cm. Find:</h2>
+  <div class="problem" id="p-4-4a">
+    <p class="question">4a. angle  POQ,  in radians</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Use the arc length formula: } s = r\theta \]</div>
+      <div class="m-step">\[ 8 = 10\theta \]</div>
+      <div class="m-step">\[ \theta = \frac{8}{10} = 0.8 \text{ radians} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-4-4b">
+    <p class="question">4b. the area of the sector  POQ</p>
+    <div class="m-steps">
+      <div class="m-step">\[ A = \frac{1}{2}r^2\theta \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}(10)^2(0.8) \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}(100)(0.8) = 50 \times 0.8 \]</div>
+      <div class="m-step">\[ A = 40 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">5. A sector of a circle, radius r cm, has a perimeter of 150 cm. Find an expression, in terms of r, for the area of the sector.</h2>
+  <div class="problem" id="p-5-5">
+    <p class="question">5. Express Area in terms of  r</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Perimeter of sector} = 2r + s = 2r + r\theta \]</div>
+      <div class="m-step">\[ 2r + r\theta = 150 \implies r\theta = 150 - 2r \implies \theta = \frac{150 - 2r}{r} \]</div>
+      <div class="m-step">\[ \text{Area} = \frac{1}{2}r^2\theta \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}r^2\left(\frac{150 - 2r}{r}\right) \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}r(150 - 2r) \]</div>
+      <div class="m-step">\[ A = 75r - r^2 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">6. ABCD is a rectangle with AB = 9 cm and BC = 18 cm. O is the midpoint of BC. OAED is a sector of a circle, centre O. Find:</h2>
+  <div class="problem" id="p-6-6a">
+    <p class="question">6a. AO</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Since O is the midpoint of BC } BO = \frac{18}{2} = 9 \text{ cm.} \]</div>
+      <div class="m-step">In right-angled  \triangle ABO:</div>
+      <div class="m-step">\[ AO^2 = AB^2 + BO^2 \]</div>
+      <div class="m-step">\[ AO^2 = 9^2 + 9^2 = 81 + 81 = 162 \]</div>
+      <div class="m-step">\[ AO = \sqrt{162} = 9\sqrt{2} \approx 12.73 \text{ cm} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-6-6b">
+    <p class="question">6b. angle  AOD,  in radians</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \tan(\angle AOB) = \frac{AB}{BO} = \frac{9}{9} = 1 \implies \angle AOB = \frac{\pi}{4} \]</div>
+      <div class="m-step">\[ \text{By symmetry } \angle DOC = \frac{\pi}{4} \]</div>
+      <div class="m-step">\[ \angle AOD = \pi - \angle AOB - \angle DOC = \pi - \frac{\pi}{4} - \frac{\pi}{4} \]</div>
+      <div class="m-step">\[ \angle AOD = \frac{\pi}{2} \text{ radians} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-6-6c">
+    <p class="question">6c. the area of the shaded region</p>
+    <div class="m-steps">
+      <div class="m-step">Shaded region = Area of sector  OAED - Area of  \triangle OAD</div>
+      <div class="m-step">\[ \text{Area of sector} = \frac{1}{2}r^2\theta = \frac{1}{2}(162)\left(\frac{\pi}{2}\right) = \frac{81\pi}{2} \]</div>
+      <div class="m-step">\[ \text{Area of } \triangle OAD = \frac{1}{2}(OA)(OD)\sin(\angle AOD) = \frac{1}{2}(162)\sin\left(\frac{\pi}{2}\right) = 81(1) = 81 \]</div>
+      <div class="m-step">\[ \text{Area} = \frac{81\pi}{2} - 81 = 81\left(\frac{\pi}{2} - 1\right) \approx 46.2 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">7. The circle has radius 12 cm and centre O. PQ is a tangent to the circle at the point P. QRO is a straight line. Find:</h2>
+  <div class="problem" id="p-7-7a">
+    <p class="question">7a. angle  POQ,  in radians</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Since PQ is a tangent at P } \angle OPQ = 90^\circ. \]</div>
+      <div class="m-step">\[ \text{In right } \triangle OPQ: \tan(\angle POQ) = \frac{PQ}{OP} = \frac{35}{12} \]</div>
+      <div class="m-step">\[ \angle POQ = \tan^{-1}\left(\frac{35}{12}\right) \approx 1.241 \text{ radians} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-7-7b">
+    <p class="question">7b. the area of sector  POR</p>
+    <div class="m-steps">
+      <div class="m-step">\[ A = \frac{1}{2}r^2\theta \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}(12)^2(1.241) \]</div>
+      <div class="m-step">\[ A = 72 \times 1.241 \approx 89.35 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-7-7c">
+    <p class="question">7c. the area of the shaded region</p>
+    <div class="m-steps">
+      <div class="m-step">Shaded Area = Area of  \triangle OPQ - Area of sector  POR</div>
+      <div class="m-step">\[ \text{Area of } \triangle OPQ = \frac{1}{2} \times 12 \times 35 = 210 \]</div>
+      <div class="m-step">\[ \text{Shaded Area} = 210 - 89.35 = 120.65 \approx 121 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">8. AOB is the sector of a circle, centre O, radius 8 cm. AC is a tangent to the circle at the point A. CBO is a straight line and the area of sector AOB is 32 cm². Find:</h2>
+  <div class="problem" id="p-8-8a">
+    <p class="question">8a. angle  AOB,  in radians</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Area of sector} = \frac{1}{2}r^2\theta \]</div>
+      <div class="m-step">\[ 32 = \frac{1}{2}(8)^2\theta = 32\theta \]</div>
+      <div class="m-step">\[ \theta = 1 \text{ radian} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-8-8b">
+    <p class="question">8b. the area of  \triangle AOC</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Since AC is tangent at A } \angle OAC = 90^\circ. \]</div>
+      <div class="m-step">\[ \text{In right } \triangle OAC: \tan(\angle AOC) = \frac{AC}{OA} \implies \tan(1) = \frac{AC}{8} \implies AC = 8\tan(1) \]</div>
+      <div class="m-step">\[ \text{Area} = \frac{1}{2} \times OA \times AC = \frac{1}{2}(8)(8\tan(1)) \]</div>
+      <div class="m-step">\[ = 32\tan(1) \approx 49.8 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-8-8c">
+    <p class="question">8c. the area of the shaded region</p>
+    <div class="m-steps">
+      <div class="m-step">Shaded Area = Area of  \triangle AOC - Area of sector  AOB</div>
+      <div class="m-step">\[ \text{Shaded Area} = 32\tan(1) - 32 \]</div>
+      <div class="m-step">\[ \approx 49.8 - 32 = 17.8 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">9. Triangle EFG is isosceles with EG = FG = 9 cm. GH is an arc of a circle, centre F, with angle HFG = 0.6 radians. Find:</h2>
+  <div class="problem" id="p-9-9a">
+    <p class="question">9a. the area of sector  HFG</p>
+    <div class="m-steps">
+      <div class="m-step">\[ A = \frac{1}{2}r^2\theta \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}(9)^2(0.6) \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}(81)(0.6) = 24.3 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-9-9b">
+    <p class="question">9b. the area of  \triangle EFG</p>
+    <div class="m-steps">
+      <div class="m-step">Drop a perpendicular from G to EF to meet at M.</div>
+      <div class="m-step">\[ \text{In right } \triangle GMF: FM = 9\cos(0.6) \text{ and } GM = 9\sin(0.6) \]</div>
+      <div class="m-step">\[ \text{Since } \triangle EFG \text{ is isosceles } EF = 2 \times FM = 18\cos(0.6) \]</div>
+      <div class="m-step">\[ \text{Area} = \frac{1}{2} \times EF \times GM = \frac{1}{2}(18\cos(0.6))(9\sin(0.6)) \]</div>
+      <div class="m-step">\[ = 81\cos(0.6)\sin(0.6) \approx 37.75 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-9-9c">
+    <p class="question">9c. the area of the shaded region</p>
+    <div class="m-steps">
+      <div class="m-step">Shaded Area = Area of  \triangle EFG - Area of sector  HFG</div>
+      <div class="m-step">Shaded Area = 37.75 - 24.3</div>
+      <div class="m-step">\[ = 13.45 \approx 13.5 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">10. The diagram shows a circle, centre O, radius 12 cm. Angle AOB = θ radians. Arc AB = 9π cm.</h2>
+  <div class="problem" id="p-10-10a">
+    <p class="question">10a. \( \text{Show that } \theta = \frac{3\pi}{4} \)</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Arc length } s = r\theta \]</div>
+      <div class="m-step">\[ 9\pi = 12\theta \]</div>
+      <div class="m-step">\[ \theta = \frac{9\pi}{12} = \frac{3\pi}{4} \text{ (Shown)} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-10-10b">
+    <p class="question">10b. Find the area of the shaded region</p>
+    <div class="m-steps">
+      <div class="m-step">Shaded Area = Area of sector  AOB - Area of  \triangle AOB</div>
+      <div class="m-step">\[ \text{Area of sector} = \frac{1}{2}(12)^2\left(\frac{3\pi}{4}\right) = 72 \times \frac{3\pi}{4} = 54\pi \]</div>
+      <div class="m-step">\[ \text{Area of } \triangle AOB = \frac{1}{2}(12)^2\sin\left(\frac{3\pi}{4}\right) = 72 \times \frac{\sqrt{2}}{2} = 36\sqrt{2} \]</div>
+      <div class="m-step">\[ \text{Shaded Area} = 54\pi - 36\sqrt{2} \approx 118.7 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">11. AOD is a sector of a circle, centre O, radius 4 cm. BOC is a sector of a circle, centre O, radius 10 cm. The shaded region has a perimeter of 18 cm. Find:</h2>
+  <div class="problem" id="p-11-11a">
+    <p class="question">11a. angle  AOD,  in radians</p>
+    <div class="m-steps">
+      <div class="m-step">\[ \text{Let } \angle AOD = \theta. \]</div>
+      <div class="m-step">Perimeter = AB + arc  BC + CD + arc  AD</div>
+      <div class="m-step">AB = OB - OA = 10 - 4 = 6  cm</div>
+      <div class="m-step">CD = OD - OC = 10 - 4 = 6  cm</div>
+      <div class="m-step">\[ \text{arc } BC = 10\theta \]</div>
+      <div class="m-step">\[ \text{arc } AD = 4\theta \]</div>
+      <div class="m-step">\[ 6 + 10\theta + 6 + 4\theta = 18 \implies 14\theta = 6 \]</div>
+      <div class="m-step">\[ \theta = \frac{6}{14} = \frac{3}{7} \text{ radians} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-11-11b">
+    <p class="question">11b. the area of the shaded region</p>
+    <div class="m-steps">
+      <div class="m-step">Shaded Area = Area of sector  BOC - Area of sector  AOD</div>
+      <div class="m-step">\[ A = \frac{1}{2}(10)^2\left(\frac{3}{7}\right) - \frac{1}{2}(4)^2\left(\frac{3}{7}\right) \]</div>
+      <div class="m-step">\[ A = \frac{1}{2}\left(\frac{3}{7}\right)(100 - 16) \]</div>
+      <div class="m-step">\[ A = \frac{3}{14}(84) = 3 \times 6 \]</div>
+      <div class="m-step">\[ A = 18 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">12. AOB is a sector of a circle, centre O, with radius 9 cm. Angle COD = 0.5 radians and angle ODC is a right angle. OC = 5 cm. Find:</h2>
+  <div class="problem" id="p-12-12a">
+    <p class="question">12a. OD</p>
+    <div class="m-steps">
+      <div class="m-step">In right  \triangle ODC:</div>
+      <div class="m-step">\[ \cos(0.5) = \frac{OD}{OC} \]</div>
+      <div class="m-step">\[ OD = 5\cos(0.5) \approx 4.39 \text{ cm} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-12-12b">
+    <p class="question">12b. CD</p>
+    <div class="m-steps">
+      <div class="m-step">In right  \triangle ODC:</div>
+      <div class="m-step">\[ \sin(0.5) = \frac{CD}{OC} \]</div>
+      <div class="m-step">\[ CD = 5\sin(0.5) \approx 2.40 \text{ cm} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-12-12c">
+    <p class="question">12c. the perimeter of the shaded region</p>
+    <div class="m-steps">
+      <div class="m-step">Perimeter = arc  AB + BD + arc  CD + CA</div>
+      <div class="m-step">CA = OA - OC = 9 - 5 = 4  cm</div>
+      <div class="m-step">\[ BD = OB - OD = 9 - 5\cos(0.5) \]</div>
+      <div class="m-step">arc  AB = 9(0.5) = 4.5  cm</div>
+      <div class="m-step">arc  CD = 5(0.5) = 2.5  cm</div>
+      <div class="m-step">\[ \text{Perimeter} = 4.5 + (9 - 5\cos(0.5)) + 2.5 + 4 \]</div>
+      <div class="m-step">\[ = 20 - 5\cos(0.5) \approx 20 - 4.388 = 15.612 \text{ cm} \]</div>
+    </div>
+  </div>
+  <div class="problem" id="p-12-12d">
+    <p class="question">12d. the area of the shaded region</p>
+    <div class="m-steps">
+      <div class="m-step">Shaded Area = Area of sector  AOB - Area of sector  COD</div>
+      <div class="m-step">\[ A = \frac{1}{2}(9)^2(0.5) - \frac{1}{2}(5)^2(0.5) \]</div>
+      <div class="m-step">A = 0.25(81) - 0.25(25) = 0.25(56)</div>
+      <div class="m-step">\[ A = 14 \text{ cm}^2 \]</div>
+    </div>
+  </div>
+</section>
+<section class="problem-section">
+  <h2 class="section-heading">13. FOG is a sector of a circle, centre O, with angle FOG = 1.2 radians. EOH is a sector of a circle, centre O, with radius 5 cm. The shaded region has an area of 71.4 cm². Find the perimeter of the shaded region.</h2>
+  <div class="problem" id="p-13-13">
+    <p class="question">13. Find the perimeter</p>
+    <div class="m-steps">
+      <div class="m-step">Let  R  be the radius of the large sector.</div>
+      <div class="m-step">Shaded Area = Area of sector  FOG - Area of sector  EOH</div>
+      <div class="m-step">\[ 71.4 = \frac{1}{2}(R)^2(1.2) - \frac{1}{2}(5)^2(1.2) \]</div>
+      <div class="m-step">\[ 71.4 = 0.6R^2 - 15 \]</div>
+      <div class="m-step">\[ 0.6R^2 = 86.4 \implies R^2 = 144 \implies R = 12 \text{ cm} \]</div>
+      <div class="m-step">Perimeter = arc  FG + GH + arc  EH + EF</div>
+      <div class="m-step">GH = 12 - 5 = 7  cm</div>
+      <div class="m-step">EF = 12 - 5 = 7  cm</div>
+      <div class="m-step">\[ \text{arc } FG = 12 \times 1.2 = 14.4 \text{ cm} \]</div>
+      <div class="m-step">\[ \text{arc } EH = 5 \times 1.2 = 6 \text{ cm} \]</div>
+      <div class="m-step">Perimeter = 14.4 + 7 + 6 + 7 = 34.4  cm</div>
+    </div>
+  </div>
+</section>
+</div>
+    </main>
+
+    <!-- Permanent Brand Site Footer Area Component -->
+    <footer>
+      <div class="footer-container">
+        <div class="footer-column">
+          <a aria-label="Japanify Home" href="/"
+            ><img
+              alt="Japanify - Learn Japanese Online"
+              class="footer-image"
+              height="33"
+              src="/assets/images/logo.svg"
+              width="105"
+          /></a>
+          <div class="always-open" style="padding: 0">
+            Learn Japanese Online.
+          </div>
+          <div class="accordion-content">
+            <p class="description">
+              Master Japanese through short lessons &amp; culture bites.
+            </p>
+          </div>
+        </div>
+        <div class="footer-column">
+          <div class="accordion">
+            学 Learn
+            <svg aria-hidden="true" class="arrow" height="20" width="20">
+              <use href="#icon-chevron-down"></use>
+            </svg>
+          </div>
+          <div class="accordion-content">
+            <ul>
+              <li>
+                <a href="/pages/Japanese-full-lessons-jlpt-jft-online.html"
+                  >人 Full Lessons</a
+                >
+              </li>
+              <li>
+                <a href="/pages/complete-japanese-kanji-for-n5-n4-n3.html"
+                  >字 Kanji Library</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/pages/complete-japanese-grammar-for-jlpt-jft-exam.html"
+                  >法 Grammar Rules</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/pages/complete-japanese-jlpt-jft-vocabulary-and-conversation.html"
+                  >語 Vocabulary Library</a
+                >
+              </li>
+              <li>
+                <a href="/pages/japanese-hiragana-katakana-lessons.html"
+                  >あ Hiragana &amp; Katakana</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-column">
+          <div class="accordion">
+            練 Practice
+            <svg aria-hidden="true" class="arrow" height="20" width="20">
+              <use href="#icon-chevron-down"></use>
+            </svg>
+          </div>
+          <div class="accordion-content">
+            <ul>
+              <li>
+                <a href="/pages/japanese-kanji-shortlisted-quiz.html"
+                  >字 Kanji Practice</a
+                >
+              </li>
+              <li>
+                <a href="/pages/japanese-reading-practice.html"
+                  >書 Reading Practice</a
+                >
+              </li>
+              <li>
+                <a href="/pages/complete-japanese-kanji-for-n5-n4-n3.html"
+                  >あ Alphabet Practice</a
+                >
+              </li>
+              <li>
+                <a href="/pages/japanese-grammar-quiz.html"
+                  >会 Grammar Practice</a
+                >
+              </li>
+              <li>
+                <a href="/pages/japanese-vocabulary-quiz.html"
+                  >語 Vocabulary Practice</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-column">
+          <div class="accordion">
+            技 Tips &amp; Tricks
+            <svg aria-hidden="true" class="arrow" height="20" width="20">
+              <use href="#icon-chevron-down"></use>
+            </svg>
+          </div>
+          <div class="accordion-content">
+            <ul>
+              <li>
+                <a href="/pages/japanese-study-plans.html">計 Study Plans</a>
+              </li>
+              <li>
+                <a href="/pages/kanji-memory-hacks.html">記 Life in Japan</a>
+              </li>
+              <li>
+                <a href="/pages/japanese-pronunciation-tips.html"
+                  >列 Study Materials</a
+                >
+              </li>
+              <li>
+                <a href="/pages/japanese-pronunciation-tips.html"
+                  >音 Pronunciation Tips</a
+                >
+              </li>
+              <li>
+                <a href="/pages/kanji-memory-hacks.html"
+                  >記 Kanji Memory Hacks</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-column">
+          <div class="accordion">
+            隨 Follow Us
+            <svg aria-hidden="true" class="arrow" height="20" width="20">
+              <use href="#icon-chevron-down"></use>
+            </svg>
+          </div>
+          <div class="accordion-content">
+            <ul>
+              <li>
+                <a
+                  class="social-link"
+                  href="mailto:japanify.bd@gmail.com"
+                  target="_blank"
+                  ><svg
+                    aria-hidden="true"
+                    class="footer-icon"
+                    height="24"
+                    width="24"
+                  >
+                    <use href="#icon-mail"></use>
+                  </svg>
+                  E-mail</a
+                >
+              </li>
+              <li>
+                <a class="social-link" href="/pages/about.html"
+                  ><svg
+                    aria-hidden="true"
+                    class="footer-icon"
+                    height="24"
+                    width="24"
+                  >
+                    <use href="#icon-info"></use>
+                  </svg>
+                  About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  class="social-link"
+                  href="https://www.facebook.com/@japanify"
+                  rel="noopener me"
+                  target="_blank"
+                  ><svg
+                    aria-hidden="true"
+                    class="footer-icon"
+                    height="24"
+                    width="24"
+                  >
+                    <use href="#icon-facebook"></use>
+                  </svg>
+                  Facebook</a
+                >
+              </li>
+              <li>
+                <a
+                  class="social-link"
+                  href="https://www.instagram.com/japanify.bd"
+                  rel="noopener me"
+                  target="_blank"
+                  ><svg
+                    aria-hidden="true"
+                    class="footer-icon"
+                    height="24"
+                    width="24"
+                  >
+                    <use href="#icon-instagram"></use>
+                  </svg>
+                  Instagram</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-copyright">
+        <span> © Japanify 2026 | All Rights Reserved | </span
+        ><a href="/pages/credits.html">Credits </a>
+      </div>
+    </footer>
+
+    <!-- Global JavaScript Entry Point -->
+    <script
+      nonce="&lt;?= $csp_nonce ?&gt;"
+      src="/assets/javascripts/main.js"
+      type="module"
+    ></script>
+    <script
+      nonce="&lt;?= $csp_nonce ?&gt;"
+      src="/assets/javascripts/circle.js"
+      type="module"
+    ></script>
+</body>
+</html>
